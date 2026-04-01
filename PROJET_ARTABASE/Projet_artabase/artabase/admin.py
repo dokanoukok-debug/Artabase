@@ -16,9 +16,3 @@ class ImageAdmin(admin.ModelAdmin):
     filter_horizontal = ("licences",)
 
 
-admin.site.register(LieuDeConservation)
-admin.site.register(Materiau)
-admin.site.register(Typologie)
-admin.site.register(Tag)
-admin.site.register(Decor)
-admin.site.register(Licence)
