@@ -1,0 +1,37 @@
+{% extends "artabase/base.html" %}
+
+{% block titre %}Œuvres | {{ block.super }}{% endblock %}
+
+{% block contenu %}
+<h1>Œuvres ({{ oeuvres|length }})</h1>
+
+<div class="row row-cols-1 row-cols-md-3 g-4">
+    {% for oeuvre in oeuvres %}
+    <div class="col">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">{{ oeuvre.nom_oeuvre }}
+                    <span class="small text-secondary"> ({{ oeuvre.date_creation }})</span>
+                </h5>
+                <p class="small">
+                    {% for artiste in oeuvre.artistes.all %}
+                        <a href="{% url 'fiche_artiste' artiste.id %}">{{ artiste }}</a>
+                        {% if not forloop.last %} ; {% endif %}
+                    {% endfor %}
+                </p>
+                <p class="card-text text-muted small">{{ oeuvre.lieu_conservation }}</p>
+                <hr>
+                <p class="card-text">
+                    {% for tag in oeuvre.tags.all %}
+                        <span class="badge bg-secondary">{{ tag }}</span>
+                    {% endfor %}
+                </p>
+                <a href="{% url 'fiche_oeuvre' oeuvre.id %}" title="Lien vers la fiche de l'œuvre">Voir</a>
+            </div>
+        </div>
+    </div>
+    {% empty %}
+    <p class="text-muted fst-italic">Aucune œuvre enregistrée.</p>
+    {% endfor %}
+</div>
+{% endblock %}
