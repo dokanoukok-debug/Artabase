@@ -1,0 +1,29 @@
+/* PROJET_DJANGO/projet_hn/mini_babelio/static/mini_babelio/css/base.css */
+
+/* HEADER fond nav barre */
+.custom-header {
+    background-color: #1a1a1a !important;
+}
+
+/* HEADER : texte / liens blanc */
+.custom-header .navbar-brand,
+.custom-header .nav-link {
+    color: #ffffff !important;
+}
+
+/* HEADER : couleur survol liens nav barre */
+.custom-header .nav-link:hover {
+    color: #cccccc !important; 
+}
+
+/* FOOTER : fond et texte couleur */
+.custom-footer {
+    background-color: #1a1a1a !important;
+    color: #ffffff !important;
+}
+
+/*BODY : fond bleu nuit et texte blanc*/
+body {
+    background-color: #202029 !important;
+    color: #ffffff !important; 
+}

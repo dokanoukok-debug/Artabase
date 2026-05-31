@@ -1,0 +1,326 @@
+{% extends 'artabase/base.html' %}
+
+{% block title %}{{ oeuvre.nom_oeuvre }} — Artabase{% endblock %}
+
+{% block contenu %}
+
+
+<div class="fiche-container">
+
+  {# ── FIL D'ARIANE ─────────────────────────────────────── #}
+  <nav class="breadcrumb">
+    <a href="{% url 'home' %}">Accueil</a>
+    <span>›</span>
+    <a href="{% url 'page_collection' %}">Collection</a>
+    <span>›</span>
+    <span>{{ oeuvre.nom_oeuvre }}</span>
+  </nav>
+
+  {# ── EN-TÊTE ──────────────────────────────────────────── #}
+  <header class="fiche-header">
+    <h1 class="fiche-titre">{{ oeuvre.nom_oeuvre }}</h1>
+    {% if oeuvre.date_creation %}
+      <span class="fiche-date">{{ oeuvre.date_creation }}</span>
+    {% endif %}
+  </header>
+
+  <div class="fiche-body">
+
+    {# ── IMAGE ────────────────────────────────────────────── #}
+    {% with oeuvre.images.first as img %}
+      {% if img %}
+        <div class="fiche-image-wrapper">
+          <img src="{{ img.url_source }}" alt="{{ oeuvre.nom_oeuvre }}" class="fiche-image">
+          {% if img.licences.all %}
+            <p class="fiche-licence">
+              {% for l in img.licences.all %}{{ l.diff_licence }}{% if not forloop.last %}, {% endif %}{% endfor %}
+            </p>
+          {% endif %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    {# ── MÉTADONNÉES ──────────────────────────────────────── #}
+    <div class="fiche-meta">
+
+      <table class="fiche-table">
+
+        {# Artistes #}
+        {% if oeuvre.artistes.all %}
+        <tr>
+          <th>Artiste(s)</th>
+          <td>
+            {% for a in oeuvre.artistes.all %}
+              <a href="{% url 'fiche_artiste' a.id %}">
+                {{ a.prenom }} {{ a.nom }}
+              </a>{% if not forloop.last %} ; {% endif %}
+            {% endfor %}
+          </td>
+        </tr>
+        {% endif %}
+
+        {# Lieu de conservation #}
+        {% if oeuvre.lieu_conservation %}
+        <tr>
+          <th>Conservation</th>
+          <td>
+            <a href="{% url 'fiche_lieu' oeuvre.lieu_conservation.id %}">
+              {{ oeuvre.lieu_conservation.nom_lieu }}
+            </a>
+          </td>
+        </tr>
+        {% endif %}
+
+        {# Numéro d'inventaire #}
+        {% if oeuvre.n_inventaire %}
+        <tr>
+          <th>N° inventaire</th>
+          <td>{{ oeuvre.n_inventaire }}</td>
+        </tr>
+        {% endif %}
+
+        {# Pays de provenance #}
+        {% if oeuvre.pays_de_provenance %}
+        <tr>
+          <th>Provenance</th>
+          <td>{{ oeuvre.pays_de_provenance }}</td>
+        </tr>
+        {% endif %}
+
+        {# Typologies #}
+        {% if oeuvre.typologies.all %}
+        <tr>
+          <th>Typologie</th>
+          <td>
+            {% for t in oeuvre.typologies.all %}
+              {{ t.type_typologie }}{% if not forloop.last %} ; {% endif %}
+            {% endfor %}
+          </td>
+        </tr>
+        {% endif %}
+
+        {# Matériaux #}
+        {% if oeuvre.materiaux.all %}
+        <tr>
+          <th>Matériaux</th>
+          <td>
+            {% for m in oeuvre.materiaux.all %}
+              {{ m.type_materiau }}{% if not forloop.last %} ; {% endif %}
+            {% endfor %}
+          </td>
+        </tr>
+        {% endif %}
+
+        {# Iconographie / Décors #}
+        {% if oeuvre.decors.all %}
+        <tr>
+          <th>Iconographie</th>
+          <td>
+            {% for d in oeuvre.decors.all %}
+              {{ d.type_decor }}{% if not forloop.last %} ; {% endif %}
+            {% endfor %}
+          </td>
+        </tr>
+        {% endif %}
+
+        {# Règne #}
+        {% if oeuvre.regne %}
+        <tr>
+          <th>Règne</th>
+          <td>{{ oeuvre.regne }}</td>
+        </tr>
+        {% endif %}
+
+        {# Tags #}
+        {% if oeuvre.tags.all %}
+        <tr>
+          <th>Tags</th>
+          <td>
+            {% for tag in oeuvre.tags.all %}
+              <span class="tag">{{ tag.mot_cle }}</span>
+            {% endfor %}
+          </td>
+        </tr>
+        {% endif %}
+
+        {# Source #}
+        {% if oeuvre.source %}
+        <tr>
+          <th>Source</th>
+          <td>
+            {% if "http" in oeuvre.source %}
+              <a href="{{ oeuvre.source }}" target="_blank" rel="noopener">
+                {{ oeuvre.source }}
+              </a>
+            {% else %}
+              {{ oeuvre.source }}
+            {% endif %}
+          </td>
+        </tr>
+        {% endif %}
+
+      </table>
+
+      {# Note #}
+      {% if oeuvre.note %}
+      <div class="fiche-note">
+        <h2>Note</h2>
+        <p>{{ oeuvre.note }}</p>
+      </div>
+      {% endif %}
+
+    </div>{# fin .fiche-meta #}
+  </div>{# fin .fiche-body #}
+
+  {# ── RETOUR ───────────────────────────────────────────── #}
+  <div class="fiche-retour">
+    <a href="{% url 'page_collection' %}" class="btn-retour">← Retour à la collection</a>
+  </div>
+
+</div>{# fin .fiche-container #}
+
+{% endblock %}
+
+
+{% block extra_css %}
+<style>
+  .fiche-container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+  }
+
+  /* Fil d'ariane */
+  .breadcrumb {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 1.5rem;
+  }
+  .breadcrumb a { color: #aaa; text-decoration: none; }
+  .breadcrumb a:hover { color: #fff; }
+  .breadcrumb span { margin: 0 0.4rem; }
+
+  /* En-tête */
+  .fiche-header {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #333;
+    padding-bottom: 1rem;
+  }
+  .fiche-titre {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+  }
+  .fiche-date {
+    color: #888;
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  /* Corps */
+  .fiche-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+  }
+  @media (max-width: 700px) {
+    .fiche-body { grid-template-columns: 1fr; }
+  }
+
+  /* Image */
+  .fiche-image-wrapper {
+    position: sticky;
+    top: 1.5rem;
+  }
+  .fiche-image {
+    width: 100%;
+    border-radius: 6px;
+    display: block;
+  }
+  .fiche-licence {
+    font-size: 0.75rem;
+    color: #666;
+    margin-top: 0.5rem;
+    text-align: center;
+  }
+
+  /* Table métadonnées */
+  .fiche-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+  .fiche-table tr {
+    border-bottom: 1px solid #2a2a2a;
+  }
+  .fiche-table th {
+    text-align: left;
+    color: #888;
+    font-weight: 500;
+    padding: 0.6rem 1rem 0.6rem 0;
+    white-space: nowrap;
+    vertical-align: top;
+    width: 35%;
+  }
+  .fiche-table td {
+    padding: 0.6rem 0;
+    color: #ddd;
+    vertical-align: top;
+  }
+  .fiche-table a {
+    color: #ddd;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .fiche-table a:hover { color: #fff; }
+
+  /* Tags */
+  .tag {
+    display: inline-block;
+    background: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 3px;
+    padding: 0.15rem 0.5rem;
+    font-size: 0.8rem;
+    margin: 0.1rem 0.2rem 0.1rem 0;
+    color: #ccc;
+  }
+
+  /* Note */
+  .fiche-note {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #333;
+  }
+  .fiche-note h2 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #888;
+    margin: 0 0 0.75rem;
+  }
+  .fiche-note p {
+    font-size: 0.9rem;
+    color: #bbb;
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  /* Retour */
+  .fiche-retour {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #2a2a2a;
+  }
+  .btn-retour {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  .btn-retour:hover { color: #fff; }
+</style>
+{% endblock %}

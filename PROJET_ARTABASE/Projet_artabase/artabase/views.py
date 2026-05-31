@@ -4,6 +4,8 @@ from .models import Oeuvre, Artiste, LieuDeConservation
 from .forms import FormulaireRecherche
 
 
+# ── ACCUEIL ────────────────────────────────────────────
+
 def home(request):
     context = {
         'nb_oeuvres':   Oeuvre.objects.count(),
@@ -13,14 +15,43 @@ def home(request):
     return render(request, 'artabase/home.html', context)
 
 
+# ── COLLECTION (anciennement page_oeuvres) ─────────────
 
-def page_oeuvres(request):
-    oeuvres = Oeuvre.objects.all().order_by('nom_oeuvre')
-    context = {
+def page_collection(request):
+    # Récupère le paramètre "q" de l'URL (recherche GET)
+    query = request.GET.get('q', '').strip()
+
+    # Par défaut toutes les œuvres
+    oeuvres = Oeuvre.objects.all()
+
+    # Si l'utilisateur a tapé quelque chose, on filtre
+    if query:
+        oeuvres = oeuvres.filter(
+            Q(nom_oeuvre__icontains=query) |
+            Q(date_creation__icontains=query) |
+            Q(source__icontains=query) |
+            Q(regne__icontains=query) |
+            Q(iconographie__icontains=query) |
+            Q(note__icontains=query) |
+            Q(n_inventaire__icontains=query) |
+            Q(artistes__nom__icontains=query) |
+            Q(materiaux__type_materiau__icontains=query) |
+            Q(typologies__type_typologie__icontains=query) |
+            Q(tags__mot_cle__icontains=query) |
+            Q(decors__type_decor__icontains=query) |
+            Q(pays_de_provenance__pays__icontains=query) |
+            Q(lieu_conservation__nom_lieu__icontains=query)
+        ).distinct()
+    else:
+        query = None
+
+    return render(request, 'artabase/pages/page_collection.html', {
         'oeuvres': oeuvres,
-    }
-    return render(request, 'artabase/pages/page_oeuvres.html', context)
+        'query':   query,
+    })
 
+
+# ── FICHE OEUVRE ───────────────────────────────────────
 
 def fiche_oeuvre(request, id):
     oeuvre = get_object_or_404(Oeuvre, id=id)
@@ -30,6 +61,7 @@ def fiche_oeuvre(request, id):
     return render(request, 'artabase/fiches/fiche_oeuvre.html', context)
 
 
+# ── ARTISTES ───────────────────────────────────────────
 
 def page_artistes(request):
     artistes = Artiste.objects.all().order_by('nom')
@@ -49,6 +81,27 @@ def fiche_artiste(request, id):
     return render(request, 'artabase/fiches/fiche_artiste.html', context)
 
 
+# ── LIEUX ──────────────────────────────────────────────
+
+def page_lieux(request):
+    lieux = LieuDeConservation.objects.all().order_by('nom_lieu')
+    context = {
+        'lieux': lieux,
+    }
+    return render(request, 'artabase/pages/page_lieux.html', context)
+
+
+def fiche_lieu(request, id):
+    lieu = get_object_or_404(LieuDeConservation, id=id)
+    oeuvres = lieu.oeuvre_set.all()
+    context = {
+        'lieu':    lieu,
+        'oeuvres': oeuvres,
+    }
+    return render(request, 'artabase/fiches/fiche_lieu.html', context)
+
+
+# ── RECHERCHE AVANCEE (formulaire POST) ────────────────
 
 def recherche(request):
     resultats = Oeuvre.objects.none()

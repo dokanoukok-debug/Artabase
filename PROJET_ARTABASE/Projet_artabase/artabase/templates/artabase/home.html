@@ -3,26 +3,29 @@
 {% block titre %}Artabase{% endblock %}
 
 {% block contenu %}
-<div class="row">
-    <div class="col">
-        <div class="card">
-            <div class="card-body text-center">
-                <h5 class="card-title">{{ nb_oeuvres }}</h5>
-                <p class="card-text">œuvres</p>
-                <hr>
-                <a href="{% url 'page_oeuvres' %}">Voir</a>
+<div class="row g-4">
+
+    <div class="col-12 col-md-6">
+        <div class="card h-100 bg-dark bg-opacity-50 text-white border-secondary shadow-sm">
+            <div class="card-body text-center py-5">
+                <h5 class="display-4 fw-bold text-white">{{ nb_oeuvres }}</h5>
+                <p class="card-text text-light opacity-75">œuvres</p>
+                <hr class="border-secondary">
+                <a href="{% url 'page_collection' %}" class="text-decoration-none link-light">Voir</a>
             </div>
         </div>
     </div>
-    <div class="col">
-        <div class="card">
-            <div class="card-body text-center">
-                <h5 class="card-title">{{ nb_artistes }}</h5>
-                <p class="card-text">artistes</p>
-                <hr>
-                <a href="{% url 'page_artistes' %}">Voir</a>
+
+    <div class="col-12 col-md-6">
+        <div class="card h-100 bg-dark bg-opacity-50 text-white border-secondary shadow-sm">
+            <div class="card-body text-center py-5">
+                <h5 class="display-4 fw-bold text-white">{{ nb_artistes }}</h5>
+                <p class="card-text text-light opacity-75">artistes</p>
+                <hr class="border-secondary">
+                <a href="{% url 'page_artistes' %}" class="text-decoration-none link-light">Voir</a>
             </div>
         </div>
     </div>
+
 </div>
 {% endblock %}
