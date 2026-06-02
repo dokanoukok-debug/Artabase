@@ -1,4 +1,7 @@
 from django.contrib import admin
+
+# Register your models here.
+from django.contrib import admin
 from .models import (
     Pays, Artiste, LieuDeConservation, Materiau, Typologie,
     Tag, Decor, Licence, Oeuvre, Image
@@ -61,26 +64,26 @@ class LieuDeConservationAdmin(admin.ModelAdmin):
 
 @admin.register(Materiau)
 class MateriauAdmin(admin.ModelAdmin):
-    list_display = ('type_materiau',)
-    search_fields = ('type_materiau',)
+    list_display = ('type_materiau','catego_materiau')
+    search_fields = ('type_materiau','catego_materiau')
     search_help_text = "Rechercher par nom de matériau (ex: bronze, marbre, huile sur toile...)"
     fieldsets = (
         ('Matériau', {
             'description': 'Matière utilisée dans la fabrication de l\'œuvre.',
-            'fields': ('type_materiau',)
+            'fields': ('type_materiau','catego_materiau')
         }),
     )
 
 
 @admin.register(Typologie)
 class TypologieAdmin(admin.ModelAdmin):
-    list_display = ('type_typologie',)
-    search_fields = ('type_typologie',)
+    list_display = ('type_typologie','catego_typologie')
+    search_fields = ('type_typologie','catego_typologie')
     search_help_text = "Rechercher par type typologique (ex: statuette, vase, bas-relief...)"
     fieldsets = (
         ('Typologie', {
             'description': 'Classification typologique de l\'œuvre.',
-            'fields': ('type_typologie',)
+            'fields': ('type_typologie','catego_typologie')
         }),
     )
 
@@ -184,9 +187,13 @@ class ImageAdmin(admin.ModelAdmin):
     search_help_text = "Rechercher par titre d'image, photographe ou titre de l'œuvre associée"
     list_filter = ('licences', 'date')
     fieldsets = (
+        ('Upllad Image', {
+            'description': "La ou on télécharge l'image.",
+            'fields': ('image', 'url_source')
+        }),
         ('Identification', {
             'description': 'Informations principales de l\'image.',
-            'fields': ('nom_image', 'url_source', 'oeuvre')
+            'fields': ('nom_image', 'oeuvre')
         }),
         ('Métadonnées', {
             'description': 'Informations techniques et auteur de l\'image.',

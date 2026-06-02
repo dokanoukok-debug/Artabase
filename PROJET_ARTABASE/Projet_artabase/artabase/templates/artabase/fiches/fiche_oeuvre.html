@@ -1,326 +1,170 @@
-{% extends 'artabase/base.html' %}
+{% extends "artabase/base.html" %}
+{% load static %}
 
-{% block title %}{{ oeuvre.nom_oeuvre }} — Artabase{% endblock %}
-
-{% block contenu %}
-
-
-<div class="fiche-container">
-
-  {# ── FIL D'ARIANE ─────────────────────────────────────── #}
-  <nav class="breadcrumb">
-    <a href="{% url 'home' %}">Accueil</a>
-    <span>›</span>
-    <a href="{% url 'page_collection' %}">Collection</a>
-    <span>›</span>
-    <span>{{ oeuvre.nom_oeuvre }}</span>
-  </nav>
-
-  {# ── EN-TÊTE ──────────────────────────────────────────── #}
-  <header class="fiche-header">
-    <h1 class="fiche-titre">{{ oeuvre.nom_oeuvre }}</h1>
-    {% if oeuvre.date_creation %}
-      <span class="fiche-date">{{ oeuvre.date_creation }}</span>
-    {% endif %}
-  </header>
-
-  <div class="fiche-body">
-
-    {# ── IMAGE ────────────────────────────────────────────── #}
-    {% with oeuvre.images.first as img %}
-      {% if img %}
-        <div class="fiche-image-wrapper">
-          <img src="{{ img.url_source }}" alt="{{ oeuvre.nom_oeuvre }}" class="fiche-image">
-          {% if img.licences.all %}
-            <p class="fiche-licence">
-              {% for l in img.licences.all %}{{ l.diff_licence }}{% if not forloop.last %}, {% endif %}{% endfor %}
-            </p>
-          {% endif %}
-        </div>
-      {% endif %}
-    {% endwith %}
-
-    {# ── MÉTADONNÉES ──────────────────────────────────────── #}
-    <div class="fiche-meta">
-
-      <table class="fiche-table">
-
-        {# Artistes #}
-        {% if oeuvre.artistes.all %}
-        <tr>
-          <th>Artiste(s)</th>
-          <td>
-            {% for a in oeuvre.artistes.all %}
-              <a href="{% url 'fiche_artiste' a.id %}">
-                {{ a.prenom }} {{ a.nom }}
-              </a>{% if not forloop.last %} ; {% endif %}
-            {% endfor %}
-          </td>
-        </tr>
-        {% endif %}
-
-        {# Lieu de conservation #}
-        {% if oeuvre.lieu_conservation %}
-        <tr>
-          <th>Conservation</th>
-          <td>
-            <a href="{% url 'fiche_lieu' oeuvre.lieu_conservation.id %}">
-              {{ oeuvre.lieu_conservation.nom_lieu }}
-            </a>
-          </td>
-        </tr>
-        {% endif %}
-
-        {# Numéro d'inventaire #}
-        {% if oeuvre.n_inventaire %}
-        <tr>
-          <th>N° inventaire</th>
-          <td>{{ oeuvre.n_inventaire }}</td>
-        </tr>
-        {% endif %}
-
-        {# Pays de provenance #}
-        {% if oeuvre.pays_de_provenance %}
-        <tr>
-          <th>Provenance</th>
-          <td>{{ oeuvre.pays_de_provenance }}</td>
-        </tr>
-        {% endif %}
-
-        {# Typologies #}
-        {% if oeuvre.typologies.all %}
-        <tr>
-          <th>Typologie</th>
-          <td>
-            {% for t in oeuvre.typologies.all %}
-              {{ t.type_typologie }}{% if not forloop.last %} ; {% endif %}
-            {% endfor %}
-          </td>
-        </tr>
-        {% endif %}
-
-        {# Matériaux #}
-        {% if oeuvre.materiaux.all %}
-        <tr>
-          <th>Matériaux</th>
-          <td>
-            {% for m in oeuvre.materiaux.all %}
-              {{ m.type_materiau }}{% if not forloop.last %} ; {% endif %}
-            {% endfor %}
-          </td>
-        </tr>
-        {% endif %}
-
-        {# Iconographie / Décors #}
-        {% if oeuvre.decors.all %}
-        <tr>
-          <th>Iconographie</th>
-          <td>
-            {% for d in oeuvre.decors.all %}
-              {{ d.type_decor }}{% if not forloop.last %} ; {% endif %}
-            {% endfor %}
-          </td>
-        </tr>
-        {% endif %}
-
-        {# Règne #}
-        {% if oeuvre.regne %}
-        <tr>
-          <th>Règne</th>
-          <td>{{ oeuvre.regne }}</td>
-        </tr>
-        {% endif %}
-
-        {# Tags #}
-        {% if oeuvre.tags.all %}
-        <tr>
-          <th>Tags</th>
-          <td>
-            {% for tag in oeuvre.tags.all %}
-              <span class="tag">{{ tag.mot_cle }}</span>
-            {% endfor %}
-          </td>
-        </tr>
-        {% endif %}
-
-        {# Source #}
-        {% if oeuvre.source %}
-        <tr>
-          <th>Source</th>
-          <td>
-            {% if "http" in oeuvre.source %}
-              <a href="{{ oeuvre.source }}" target="_blank" rel="noopener">
-                {{ oeuvre.source }}
-              </a>
-            {% else %}
-              {{ oeuvre.source }}
-            {% endif %}
-          </td>
-        </tr>
-        {% endif %}
-
-      </table>
-
-      {# Note #}
-      {% if oeuvre.note %}
-      <div class="fiche-note">
-        <h2>Note</h2>
-        <p>{{ oeuvre.note }}</p>
-      </div>
-      {% endif %}
-
-    </div>{# fin .fiche-meta #}
-  </div>{# fin .fiche-body #}
-
-  {# ── RETOUR ───────────────────────────────────────────── #}
-  <div class="fiche-retour">
-    <a href="{% url 'page_collection' %}" class="btn-retour">← Retour à la collection</a>
-  </div>
-
-</div>{# fin .fiche-container #}
-
+{% block titre %}
+{{ oeuvre.nom_oeuvre }} | {{ block.super }}
 {% endblock %}
 
+{% block breadcrumb %}
+    <li class="breadcrumb-item"><a href="{% url 'page_collection' %}" class="text-decoration-none link-light opacity-75">Collection</a></li>
+    <li class="breadcrumb-item active text-white fw-semibold" aria-current="page">{{ oeuvre.nom_oeuvre }}</li>
+{% endblock %}
 
-{% block extra_css %}
-<style>
-  .fiche-container {
-    max-width: 900px;
-    margin: 2rem auto;
-    padding: 0 1.5rem;
-  }
+{% block contenu %}
+<div class="container mt-4">
+    
+    <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold text-white border-bottom border-secondary d-inline-block pb-2 px-4 text-uppercase">
+            {{ oeuvre.nom_oeuvre }}
+        </h1>
+    </div>
 
-  /* Fil d'ariane */
-  .breadcrumb {
-    font-size: 0.85rem;
-    color: #888;
-    margin-bottom: 1.5rem;
-  }
-  .breadcrumb a { color: #aaa; text-decoration: none; }
-  .breadcrumb a:hover { color: #fff; }
-  .breadcrumb span { margin: 0 0.4rem; }
+    <div class="row g-4 align-items-start">
+        
+        <div class="col-12 col-md-5 col-lg-4 text-center">
+            {% if oeuvre.image_set.exists %}
+                {% with oeuvre.image_set.first as img %}
+                    <img src="{{ img.url }}" alt="{{ img.nom_d_image }}" class="img-fluid rounded shadow border border-secondary">
+                    {% if img.artiste %}
+                        <p class="text-light opacity-50 small mt-1">Crédit photo : {{ img.artiste }}</p>
+                    {% endif %}
+                {% endwith %}
+            {% else %}
+                <div class="p-5 rounded border border-secondary bg-dark text-center text-muted shadow">
+                    <span class="fs-1">🖼️</span>
+                    <p class="small mb-0 mt-2">Aucune illustration disponible</p>
+                </div>
+            {% endif %}
+            
+            {% if oeuvre.n_inventaire %}
+                <p class="text-light opacity-50 small mt-3">N° d'inventaire : <strong>{{ oeuvre.n_inventaire }}</strong></p>
+            {% endif %}
+        </div>
 
-  /* En-tête */
-  .fiche-header {
-    display: flex;
-    align-items: baseline;
-    gap: 1rem;
-    margin-bottom: 2rem;
-    border-bottom: 1px solid #333;
-    padding-bottom: 1rem;
-  }
-  .fiche-titre {
-    font-size: 1.8rem;
-    font-weight: 700;
-    margin: 0;
-  }
-  .fiche-date {
-    color: #888;
-    font-size: 1rem;
-    white-space: nowrap;
-  }
+        <div class="col-12 col-md-7 col-lg-8">
+            <div class="p-4 rounded shadow border border-secondary text-white" style="background-color: rgba(255, 255, 255, 0.1);">
+                
+                <h3 class="h4 border-bottom border-light border-opacity-25 pb-2 mb-4 text-white fw-bold">Spécifications Techniques</h3>
+                
+                <div class="row row-cols-1 row-cols-sm-2 g-4 small">
+                    
+                    {% if oeuvre.artiste.exists %}
+                    <div class="col">
+                        <strong class="text-light opacity-75">Artiste / Créateur :</strong><br>
+                        {% for art in oeuvre.artiste.all %}
+                            <a href="{% url 'fiche_artiste' art.id_artiste %}" class="link-warning text-decoration-none fw-semibold">
+                                {{ art.prenom }} {{ art.nom }} {% if art.pseudonyme %}({{ art.pseudonyme }}){% endif %}
+                            </a>
+                            <span class="d-block text-light opacity-50 small">Rôle : {{ art.role|default:"Non spécifié" }}</span>
+                            {% if not forloop.last %}<hr class="my-1 border-secondary opacity-25">{% endif %}
+                        {% endfor %}
+                    </div>
+                    {% endif %}
 
-  /* Corps */
-  .fiche-body {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-    align-items: start;
-  }
-  @media (max-width: 700px) {
-    .fiche-body { grid-template-columns: 1fr; }
-  }
+                    {% if oeuvre.date_creation %}
+                    <div class="col">
+                        <strong class="text-light opacity-75">Date de création :</strong><br>
+                        <span class="fs-6 fw-semibold">{{ oeuvre.date_creation }}</span>
+                    </div>
+                    {% endif %}
 
-  /* Image */
-  .fiche-image-wrapper {
-    position: sticky;
-    top: 1.5rem;
-  }
-  .fiche-image {
-    width: 100%;
-    border-radius: 6px;
-    display: block;
-  }
-  .fiche-licence {
-    font-size: 0.75rem;
-    color: #666;
-    margin-top: 0.5rem;
-    text-align: center;
-  }
+                    {% if oeuvre.lieu_conservation %}
+                    <div class="col">
+                        <strong class="text-light opacity-75">Lieu de conservation :</strong><br>
+                        <span class="fw-semibold">{{ oeuvre.lieu_conservation.nom_lieu }}</span>
+                        {% if oeuvre.lieu_conservation.nom_collection %}
+                            <span class="d-block text-white-50">Coll. {{ oeuvre.lieu_conservation.nom_collection }}</span>
+                        {% endif %}
+                        <span class="d-block text-light opacity-50 small">
+                            {{ oeuvre.lieu_conservation.adresse_lieu }}, {{ oeuvre.lieu_conservation.code_postal }}
+                        </span>
+                    </div>
+                    {% endif %}
 
-  /* Table métadonnées */
-  .fiche-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 0.92rem;
-  }
-  .fiche-table tr {
-    border-bottom: 1px solid #2a2a2a;
-  }
-  .fiche-table th {
-    text-align: left;
-    color: #888;
-    font-weight: 500;
-    padding: 0.6rem 1rem 0.6rem 0;
-    white-space: nowrap;
-    vertical-align: top;
-    width: 35%;
-  }
-  .fiche-table td {
-    padding: 0.6rem 0;
-    color: #ddd;
-    vertical-align: top;
-  }
-  .fiche-table a {
-    color: #ddd;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-  .fiche-table a:hover { color: #fff; }
+                    {% if oeuvre.pays %}
+                    <div class="col">
+                        <strong class="text-light opacity-75">Provenance d'origine :</strong><br>
+                        <span class="fw-semibold">{{ oeuvre.pays.pays }}</span>
+                        {% if oeuvre.pays.region or oeuvre.pays.ville %}
+                            <span class="d-block text-light opacity-50 small">
+                                {{ oeuvre.pays.region|default:"" }} {{ oeuvre.pays.ville|default:"" }}
+                            </span>
+                        {% endif %}
+                    </div>
+                    {% endif %}
 
-  /* Tags */
-  .tag {
-    display: inline-block;
-    background: #2a2a2a;
-    border: 1px solid #444;
-    border-radius: 3px;
-    padding: 0.15rem 0.5rem;
-    font-size: 0.8rem;
-    margin: 0.1rem 0.2rem 0.1rem 0;
-    color: #ccc;
-  }
+                    {% if oeuvre.regne %}
+                    <div class="col">
+                        <strong class="text-light opacity-75">Règne :</strong><br>
+                        {{ oeuvre.regne }}
+                    </div>
+                    {% endif %}
 
-  /* Note */
-  .fiche-note {
-    margin-top: 1.5rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid #333;
-  }
-  .fiche-note h2 {
-    font-size: 0.9rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: #888;
-    margin: 0 0 0.75rem;
-  }
-  .fiche-note p {
-    font-size: 0.9rem;
-    color: #bbb;
-    line-height: 1.7;
-    margin: 0;
-  }
+                    {% if oeuvre.source %}
+                    <div class="col">
+                        <strong class="text-light opacity-75">Source documentaire :</strong><br>
+                        <span class="text-wrap text-break opacity-90">{{ oeuvre.source }}</span>
+                    </div>
+                    {% endif %}
 
-  /* Retour */
-  .fiche-retour {
-    margin-top: 3rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid #2a2a2a;
-  }
-  .btn-retour {
-    color: #aaa;
-    text-decoration: none;
-    font-size: 0.9rem;
-  }
-  .btn-retour:hover { color: #fff; }
-</style>
+                    {% if oeuvre.materiau.exists %}
+                    <div class="col-12">
+                        <strong class="text-light opacity-75">Matériau(x) :</strong><br>
+                        {% for mat in oeuvre.materiau.all %}
+                            <span class="badge bg-secondary text-dark fw-bold my-1 me-1" title="Catégorie : {{ mat.categorie_mat }}">
+                                {{ mat.materiau }}
+                            </span>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+
+                    {% if oeuvre.typologie.exists %}
+                    <div class="col-12">
+                        <strong class="text-light opacity-75">Typologie(s) :</strong><br>
+                        {% for typo in oeuvre.typologie.all %}
+                            <span class="badge bg-light text-dark my-1 me-1" title="Catégorie : {{ typo.categorie_typo }}">
+                                {{ typo.type_typo }}
+                            </span>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+
+                </div>
+
+                {% if oeuvre.iconographie or oeuvre.note or oeuvre.decor.exists or oeuvre.tag.exists %}
+                    <hr class="border-light opacity-25 my-4">
+                    
+                    {% if oeuvre.decor.exists %}
+                    <div class="mb-3 small">
+                        <strong class="text-light opacity-75">Décors référencés :</strong> <br>
+                        {% for dec in oeuvre.decor.all %}
+                            <span class="badge border border-info text-info me-1 my-1">✨ {{ dec.type_decor }}</span>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+
+                    {% if oeuvre.iconographie %}
+                    <div class="mb-4">
+                        <h5 class="h6 text-white fw-bold mb-1">Description iconographique :</h5>
+                        <p class="text-light opacity-90 mb-0" style="text-align: justify;">{{ oeuvre.iconographie }}</p>
+                    </div>
+                    {% endif %}
+
+                    {% if oeuvre.note %}
+                    <div class="mb-2">
+                        <h5 class="h6 text-white fw-bold mb-1">Commentaires & Notes de recherche :</h5>
+                        <p class="text-light opacity-90 mb-0" style="text-align: justify; line-height: 1.6;">
+                            {{ oeuvre.note }}
+                        </p>
+                    </div>
+                    {% endif %}
+                    
+
+                {% endif %}
+
+            </div>
+        </div>
+
+    </div>
+</div>
 {% endblock %}

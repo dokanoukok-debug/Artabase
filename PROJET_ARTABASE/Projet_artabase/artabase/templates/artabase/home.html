@@ -3,29 +3,26 @@
 {% block titre %}Artabase{% endblock %}
 
 {% block contenu %}
-<div class="row g-4">
 
-    <div class="col-12 col-md-6">
-        <div class="card h-100 bg-dark bg-opacity-50 text-white border-secondary shadow-sm">
-            <div class="card-body text-center py-5">
-                <h5 class="display-4 fw-bold text-white">{{ nb_oeuvres }}</h5>
-                <p class="card-text text-light opacity-75">œuvres</p>
-                <hr class="border-secondary">
-                <a href="{% url 'page_collection' %}" class="text-decoration-none link-light">Voir</a>
-            </div>
-        </div>
-    </div>
-
-    <div class="col-12 col-md-6">
-        <div class="card h-100 bg-dark bg-opacity-50 text-white border-secondary shadow-sm">
-            <div class="card-body text-center py-5">
-                <h5 class="display-4 fw-bold text-white">{{ nb_artistes }}</h5>
-                <p class="card-text text-light opacity-75">artistes</p>
-                <hr class="border-secondary">
-                <a href="{% url 'page_artistes' %}" class="text-decoration-none link-light">Voir</a>
-            </div>
-        </div>
-    </div>
-
+<div style="display:flex; justify-content:center; padding: 2rem 1rem;">
+<div class="content-card home-card">
+  <h2 class="content-card-title">Bienvenue sur Artabase !</h2>
+  <p>
+    L'étude des arts de la table à la Renaissance est particulièrement intéressante,
+    car elle permet d'observer une évolution des pratiques et des manières de consommer
+    vers ce qui deviendra la table moderne. La vaisselle et les objets d'apparat constituent
+    de véritables marqueurs de richesse et de rang pour les différentes cours européennes
+    durant cette période.
+  </p>
+  <p style="margin-top:.8rem">
+    C'est dans ce contexte que s'inscrit le projet Artabase, une base de données
+    dédiée aux arts de la table et à la vaisselle d'apparat à la Renaissance, développée à la demande de notre commanditaire
+    <strong style="color:var(--gold-light)">Fanny Fréminé Garcia</strong>, doctorante en histoire de l'art au Centre d'Etudes Supérieurs de
+    la Renaissance. L'objectif est de mettre à disposition une interface numérique permettant une consultation fiable,
+    sans perte d'informations, des images et des métadonnées associées aux œuvres
+    étudiées dans le cadre de sa thèse.
+  </p>
 </div>
+</div>
+
 {% endblock %}

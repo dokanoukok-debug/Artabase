@@ -1,10 +1,11 @@
+from django.shortcuts import render
+
+# Create your views here.
 from django.shortcuts import render, get_object_or_404
 from django.db.models import Q
-from .models import Oeuvre, Artiste, LieuDeConservation
+from .models import Oeuvre, Artiste, LieuDeConservation, Materiau, Typologie, Tag, Decor
 from .forms import FormulaireRecherche
 
-
-# ── ACCUEIL ────────────────────────────────────────────
 
 def home(request):
     context = {
@@ -15,43 +16,57 @@ def home(request):
     return render(request, 'artabase/home.html', context)
 
 
-# ── COLLECTION (anciennement page_oeuvres) ─────────────
-
 def page_collection(request):
-    # Récupère le paramètre "q" de l'URL (recherche GET)
-    query = request.GET.get('q', '').strip()
-
-    # Par défaut toutes les œuvres
-    oeuvres = Oeuvre.objects.all()
-
-    # Si l'utilisateur a tapé quelque chose, on filtre
+    # 1. Recherche par mot-clé global (barre de recherche de ton site)
+    query = request.GET.get('q', '')
     if query:
-        oeuvres = oeuvres.filter(
-            Q(nom_oeuvre__icontains=query) |
-            Q(date_creation__icontains=query) |
-            Q(source__icontains=query) |
-            Q(regne__icontains=query) |
-            Q(iconographie__icontains=query) |
-            Q(note__icontains=query) |
-            Q(n_inventaire__icontains=query) |
-            Q(artistes__nom__icontains=query) |
-            Q(materiaux__type_materiau__icontains=query) |
-            Q(typologies__type_typologie__icontains=query) |
-            Q(tags__mot_cle__icontains=query) |
-            Q(decors__type_decor__icontains=query) |
-            Q(pays_de_provenance__pays__icontains=query) |
-            Q(lieu_conservation__nom_lieu__icontains=query)
-        ).distinct()
+        oeuvres = Oeuvre.objects.filter(nom_oeuvre__icontains=query)
     else:
-        query = None
+        oeuvres = Oeuvre.objects.all()
 
-    return render(request, 'artabase/pages/page_collection.html', {
-        'oeuvres': oeuvres,
-        'query':   query,
-    })
+    # 2. Récupération des filtres cochés (via les valeurs envoyées dans l'URL)
+    selected_materiaux = request.GET.getlist('materiaux')
+    selected_typologies = request.GET.getlist('typologies')
+    selected_decors = request.GET.getlist('decors')
+    selected_tags = request.GET.getlist('tags')
 
+    # 3. Filtrage dynamique (Remplace les variables de gauche par les champs de ta classe Oeuvre)
+    if selected_materiaux:
+        # Si ton champ dans Oeuvre s'appelle 'materiaux'
+        oeuvres = oeuvres.filter(materiaux__id__in=selected_materiaux)
+        
+    if selected_typologies:
+        # Si ton champ dans Oeuvre s'appelle 'typologies'
+        oeuvres = oeuvres.filter(typologies__id__in=selected_typologies)
+        
+    if selected_decors:
+        # Si ton champ dans Oeuvre s'appelle 'decors'
+        oeuvres = oeuvres.filter(decors__id__in=selected_decors)
+        
+    if selected_tags:
+        # Si ton champ dans Oeuvre s'appelle 'tags'
+        oeuvres = oeuvres.filter(tags__id__in=selected_tags)
 
-# ── FICHE OEUVRE ───────────────────────────────────────
+    # 4. Envoi du contexte complet pour alimenter le template
+    context = {
+        'oeuvres': oeuvres.distinct(),
+        'query': query,
+        
+        # Les modèles entiers pour afficher les listes à facettes
+        'tous_materiaux': Materiau.objects.all(),
+        'toutes_typologies': Typologie.objects.all(),
+        'tous_decors': Decor.objects.all(),
+        'tous_tags': Tag.objects.all(),
+        
+        # Maintien des filtres cochés à l'écran après rechargement de la page
+        'selected_materiaux': [int(x) for x in selected_materiaux if x.isdigit()],
+        'selected_typologies': [int(x) for x in selected_typologies if x.isdigit()],
+        'selected_decors': [int(x) for x in selected_decors if x.isdigit()],
+        'selected_tags': [int(x) for x in selected_tags if x.isdigit()],
+    }
+
+    return render(request, 'artabase/pages/page_collection.html', context)
+
 
 def fiche_oeuvre(request, id):
     oeuvre = get_object_or_404(Oeuvre, id=id)
@@ -60,85 +75,37 @@ def fiche_oeuvre(request, id):
     }
     return render(request, 'artabase/fiches/fiche_oeuvre.html', context)
 
-
-# ── ARTISTES ───────────────────────────────────────────
-
-def page_artistes(request):
-    artistes = Artiste.objects.all().order_by('nom')
+def about(request):
+    team_members = [ 
+         {
+            'role': 'Commanditaire : ',
+            'name': 'Fanny Fréminé Garcia',
+            'desc': 'Centre d\'Études Supérieures de la Renaissance',
+        },
+        {
+            'role': 'Chef d\'équipe et responsable du maquettage & développement web : ',
+            'name': 'Adéline Dubois',
+            'desc': 'Master Humanités Numériques au CESR',
+            
+        },
+         {
+            'role': 'Maquettage & développement web : ',
+            'name': 'Thamra Halim',
+            'desc': 'Master Humanités Numériques au CESR',
+        },
+         {
+            'role': 'Modélisation & intégration des données : ',
+            'name': 'Kokou Dokanu',
+            'desc': 'Master Humanités Numériques au CESR',
+        },
+         {
+            'role': 'Modélisation & intégration des données : ',
+            'name': 'Youvens Damus',
+            'desc': 'Master Humanités Numériques au CESR',
+        } 
+    ]
+    
     context = {
-        'artistes': artistes,
+        'team_members': team_members,
     }
-    return render(request, 'artabase/pages/page_artistes.html', context)
-
-
-def fiche_artiste(request, id):
-    artiste = get_object_or_404(Artiste, id=id)
-    oeuvres = artiste.oeuvre_set.all()
-    context = {
-        'artiste': artiste,
-        'oeuvres': oeuvres,
-    }
-    return render(request, 'artabase/fiches/fiche_artiste.html', context)
-
-
-# ── LIEUX ──────────────────────────────────────────────
-
-def page_lieux(request):
-    lieux = LieuDeConservation.objects.all().order_by('nom_lieu')
-    context = {
-        'lieux': lieux,
-    }
-    return render(request, 'artabase/pages/page_lieux.html', context)
-
-
-def fiche_lieu(request, id):
-    lieu = get_object_or_404(LieuDeConservation, id=id)
-    oeuvres = lieu.oeuvre_set.all()
-    context = {
-        'lieu':    lieu,
-        'oeuvres': oeuvres,
-    }
-    return render(request, 'artabase/fiches/fiche_lieu.html', context)
-
-
-# ── RECHERCHE AVANCEE (formulaire POST) ────────────────
-
-def recherche(request):
-    resultats = Oeuvre.objects.none()
-    if request.method == 'POST':
-        formulaire = FormulaireRecherche(request.POST)
-        if formulaire.is_valid():
-            resultats = Oeuvre.objects.all()
-            if request.POST.get('texte'):
-                resultats = resultats.filter(
-                    nom_oeuvre__icontains=request.POST.get('texte')
-                )
-            if request.POST.get('artiste'):
-                param = request.POST.get('artiste')
-                resultats = resultats.filter(
-                    Q(artistes__nom__icontains=param) |
-                    Q(artistes__prenom__icontains=param)
-                ).distinct()
-            if request.POST.get('pays'):
-                resultats = resultats.filter(
-                    pays_de_provenance=request.POST.get('pays')
-                )
-            if request.POST.get('typologie'):
-                resultats = resultats.filter(
-                    typologies=request.POST.get('typologie')
-                )
-            if request.POST.get('materiau'):
-                resultats = resultats.filter(
-                    materiaux=request.POST.get('materiau')
-                )
-            if request.POST.get('tag'):
-                resultats = resultats.filter(
-                    tags=request.POST.get('tag')
-                )
-    else:
-        formulaire = FormulaireRecherche()
-    context = {
-        'formulaire': formulaire,
-        'resultats':  resultats,
-    }
-    return render(request, 'artabase/recherche.html', context)
+    return render(request, 'artabase/pages/about.html', context)
