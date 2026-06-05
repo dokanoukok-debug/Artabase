@@ -22,23 +22,22 @@
     <div class="row g-4 align-items-start">
         
         <div class="col-12 col-md-5 col-lg-4 text-center">
-            {% if oeuvre.image_set.exists %}
-                {% with oeuvre.image_set.first as img %}
-                    <img src="{{ img.url }}" alt="{{ img.nom_d_image }}" class="img-fluid rounded shadow border border-secondary">
-                    {% if img.artiste %}
-                        <p class="text-light opacity-50 small mt-1">Crédit photo : {{ img.artiste }}</p>
-                    {% endif %}
-                {% endwith %}
-            {% else %}
-                <div class="p-5 rounded border border-secondary bg-dark text-center text-muted shadow">
-                    <span class="fs-1">🖼️</span>
-                    <p class="small mb-0 mt-2">Aucune illustration disponible</p>
-                </div>
-            {% endif %}
-            
-            {% if oeuvre.n_inventaire %}
-                <p class="text-light opacity-50 small mt-3">N° d'inventaire : <strong>{{ oeuvre.n_inventaire }}</strong></p>
-            {% endif %}
+            {% if oeuvre.images.exists %}
+    {% with oeuvre.images.first as img %}
+        {% if img.image %}
+            <img src="{{ img.image.url }}" alt="{{ img.nom_image }}"
+                 class="img-fluid rounded shadow border border-secondary">
+        {% endif %}
+        {% if img.artiste %}
+            <p class="text-light opacity-50 small mt-1">Crédit photo : {{ img.artiste }}</p>
+        {% endif %}
+    {% endwith %}
+{% else %}
+    <div class="p-5 rounded border border-secondary bg-dark text-center text-muted shadow">
+        <span class="fs-1">🖼️</span>
+        <p class="small mb-0 mt-2">Aucune illustration disponible</p>
+    </div>
+{% endif %}
         </div>
 
         <div class="col-12 col-md-7 col-lg-8">
@@ -103,7 +102,13 @@
                     {% if oeuvre.source %}
                     <div class="col">
                         <strong class="text-light opacity-75">Source documentaire :</strong><br>
-                        <span class="text-wrap text-break opacity-90">{{ oeuvre.source }}</span>
+                        {% if "http" in oeuvre.source %}
+                            <a href="{{ oeuvre.source }}" target="_blank" rel="noopener" class="text-wrap text-break link-info">
+                            {{ oeuvre.source }}
+                            </a>
+                        {% else %}
+                            <span class="text-wrap text-break opacity-90">{{ oeuvre.source }}</span>
+                        {% endif %}
                     </div>
                     {% endif %}
 

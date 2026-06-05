@@ -18,7 +18,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 STATIC_ROOT = BASE_DIR / 'artabase/static'
 STATIC_URL = 'static/'
 
-MEDIA_ROOT = BASE_DIR / 'artabase/media'
+MEDIA_ROOT = BASE_DIR / 'artabase' / 'media'
 MEDIA_URL = 'media/'
 
 # Quick-start development settings - unsuitable for production
