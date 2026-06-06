@@ -24,6 +24,7 @@
     <h2 class="h4 text-white mb-3">Œuvres associées</h2>
 
     {% if oeuvres %}
+    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
     {% for oeuvre in oeuvres %}
 <div class="col">
     <div class="card h-100 bg-dark text-white border-secondary">
@@ -49,6 +50,7 @@
     {% else %}
         <p class="text-muted fst-italic">Aucune œuvre associée.</p>
     {% endif %}
+    </div>
 
     <div class="mt-4">
         <a href="{% url 'page_collection' %}" class="btn btn-outline-light btn-sm">← Retour à la collection</a>
