@@ -75,6 +75,15 @@ def fiche_oeuvre(request, id):
     }
     return render(request, 'artabase/fiches/fiche_oeuvre.html', context)
 
+def fiche_artiste(request, id):
+    artiste = get_object_or_404(Artiste, id=id)
+    oeuvres = artiste.oeuvre_set.all()
+    context = {
+        'artiste': artiste,
+        'oeuvres': oeuvres,
+    }
+    return render(request, 'artabase/fiches/fiche_artiste.html', context)
+
 def about(request):
     team_members = [ 
          {

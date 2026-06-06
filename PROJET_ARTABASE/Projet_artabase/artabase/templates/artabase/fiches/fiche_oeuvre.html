@@ -47,14 +47,13 @@
                 
                 <div class="row row-cols-1 row-cols-sm-2 g-4 small">
                     
-                    {% if oeuvre.artiste.exists %}
+                    {% if oeuvre.artistes.exists %}
                     <div class="col">
                         <strong class="text-light opacity-75">Artiste / Créateur :</strong><br>
-                        {% for art in oeuvre.artiste.all %}
-                            <a href="{% url 'fiche_artiste' art.id_artiste %}" class="link-warning text-decoration-none fw-semibold">
+                        {% for art in oeuvre.artistes.all %}
+                            <a href="{% url 'fiche_artiste' art.id%}" class="link-warning text-decoration-none fw-semibold">
                                 {{ art.prenom }} {{ art.nom }} {% if art.pseudonyme %}({{ art.pseudonyme }}){% endif %}
                             </a>
-                            <span class="d-block text-light opacity-50 small">Rôle : {{ art.role|default:"Non spécifié" }}</span>
                             {% if not forloop.last %}<hr class="my-1 border-secondary opacity-25">{% endif %}
                         {% endfor %}
                     </div>
@@ -112,7 +111,7 @@
                     </div>
                     {% endif %}
 
-                    {% if oeuvre.materiau.exists %}
+                    {% if oeuvre.materiaux.exists %}
                     <div class="col-12">
                         <strong class="text-light opacity-75">Matériau(x) :</strong><br>
                         {% for mat in oeuvre.materiau.all %}
