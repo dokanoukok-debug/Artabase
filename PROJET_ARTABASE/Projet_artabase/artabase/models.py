@@ -120,7 +120,7 @@ class Oeuvre(models.Model):
     )
     n_inventaire = models.CharField(max_length=50)
     regne = models.CharField(max_length=50)
-    iconographie = models.CharField(max_length=100, blank=True, null=True)
+    iconographie = models.CharField(max_length=500, blank=True, null=True)
     note = models.TextField(blank=True)
     artistes = models.ManyToManyField(Artiste, blank=True)
     materiaux = models.ManyToManyField(Materiau, blank=True)

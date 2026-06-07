@@ -139,14 +139,14 @@ Collection | {{ block.super }}
                         <h4 class="card-title text-white mb-0">{{ oeuvre.nom_oeuvre }}</h4>
                         <div class="my-3 text-center bg-black bg-opacity-25 rounded p-2 overflow-hidden" style="height: 180px; display: flex; align-items: center; justify-content: center;">
                             {% if oeuvre.images.exists %}
-    {% with oeuvre.images.first as img %}
-        {% if img.image %}
-            <img src="{{ img.image.url }}" alt="{{ img.nom_image }}" class="img-fluid rounded" style="max-height: 100%; object-fit: contain;">
-        {% endif %}
-    {% endwith %}
-{% else %}
-    <div class="text-muted opacity-50">🖼️ <span class="small fst-italic">Pas d'image</span></div>
-{% endif %}
+                             {% with oeuvre.images.first as img %}
+                                  {% if img.image %}
+                                    <img src="{{ img.image.url }}" alt="{{ img.nom_image }}" class="img-fluid rounded" style="max-height: 100%; object-fit: contain;">
+                            {% endif %}
+                              {% endwith %}
+                            {% else %}
+                            <div class="text-muted opacity-50">🖼️ <span class="small fst-italic">Pas d'image</span></div>
+                        {% endif %}
                         </div>
                         <a href="{% url 'fiche_oeuvre' oeuvre.id %}" class="btn btn-outline-light mt-auto">Voir la fiche</a>
                     </div>

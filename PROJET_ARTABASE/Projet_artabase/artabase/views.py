@@ -17,10 +17,13 @@ def home(request):
 
 
 def page_collection(request):
-    # 1. Recherche par mot-clé global (barre de recherche de ton site)
     query = request.GET.get('q', '')
     if query:
-        oeuvres = Oeuvre.objects.filter(nom_oeuvre__icontains=query)
+        oeuvres = Oeuvre.objects.filter(
+            Q(nom_oeuvre__icontains=query) |
+            Q(artistes__nom__icontains=query) |
+            Q(artistes__prenom__icontains=query)
+        ).distinct()
     else:
         oeuvres = Oeuvre.objects.all()
 

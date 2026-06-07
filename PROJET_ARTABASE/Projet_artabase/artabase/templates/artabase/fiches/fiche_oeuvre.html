@@ -111,27 +111,27 @@
                     </div>
                     {% endif %}
 
-                    {% if oeuvre.materiaux.exists %}
-                    <div class="col-12">
-                        <strong class="text-light opacity-75">Matériau(x) :</strong><br>
-                        {% for mat in oeuvre.materiau.all %}
-                            <span class="badge bg-secondary text-dark fw-bold my-1 me-1" title="Catégorie : {{ mat.categorie_mat }}">
-                                {{ mat.materiau }}
-                            </span>
-                        {% endfor %}
-                    </div>
-                    {% endif %}
+                     {% if oeuvre.materiaux.exists %}
+<div class="col-12">
+    <strong class="text-light opacity-75">Matériau(x) :</strong><br>
+    {% for mat in oeuvre.materiaux.all %}
+        <span class="badge bg-secondary text-white fw-bold my-1 me-1" title="Catégorie : {{ mat.catego_materiau }}">
+            {{ mat.type_materiau }}
+        </span>
+    {% endfor %}
+</div>
+{% endif %}
 
-                    {% if oeuvre.typologie.exists %}
-                    <div class="col-12">
-                        <strong class="text-light opacity-75">Typologie(s) :</strong><br>
-                        {% for typo in oeuvre.typologie.all %}
-                            <span class="badge bg-light text-dark my-1 me-1" title="Catégorie : {{ typo.categorie_typo }}">
-                                {{ typo.type_typo }}
-                            </span>
-                        {% endfor %}
-                    </div>
-                    {% endif %}
+                    {% if oeuvre.typologies.exists %}
+<div class="col-12 mt-2">
+    <strong class="text-light opacity-75">Typologie(s) :</strong><br>
+    {% for typo in oeuvre.typologies.all %}
+        <span class="badge bg-info text-dark fw-bold my-1 me-1" title="Catégorie : {{ typo.catego_typologie }}">
+            {{ typo.type_typologie }}
+        </span>
+    {% endfor %}
+</div>
+{% endif %}
 
                 </div>
 
