@@ -1,0 +1,40 @@
+ARTABASE - Instructions d'installation
+=======================================
+
+PRÉREQUIS
+---------
+- Python 3.x
+- PostgreSQL
+
+
+1. CLONER LE DÉPÔT
+------------------
+    git clone https://scm.univ-tours.fr/22208786t/artabase.git
+    cd artabase/PROJET_ARTABASE/Projet_artabase
+
+
+2. INSTALLER LES DÉPENDANCES
+-----------------------------
+    pip install -r requirements.txt
+
+
+3. CONFIGURER LA BASE DE DONNÉES (PostgreSQL)
+----------------------------------------------
+Créer une base de données locale avec les paramètres suivants :
+
+    Nom         : artabase_db
+    Utilisateur : artabase
+    Mot de passe : KokouYouvens
+    Hôte        : localhost
+
+
+4. APPLIQUER LES MIGRATIONS
+----------------------------
+    python manage.py migrate
+
+
+5. LANCER LE SERVEUR
+---------------------
+    python manage.py runserver
+
+Le site sera accessible à l'adresse : http://127.0.0.1:8000
