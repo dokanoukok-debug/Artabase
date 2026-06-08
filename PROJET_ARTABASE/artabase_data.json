@@ -1,0 +1,3645 @@
+[
+{
+  "model": "artabase.artiste",
+  "pk": 1,
+  "fields": {
+    "nom": "Heiden",
+    "prenom": "Marcus",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 2,
+  "fields": {
+    "nom": "florentin",
+    "prenom": "orfèvre",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 3,
+  "fields": {
+    "nom": "vénitienne (?) (vase)",
+    "prenom": "Fabrication",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 4,
+  "fields": {
+    "nom": "florentin (?) (monture)",
+    "prenom": "orfèvre",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 5,
+  "fields": {
+    "nom": "dei Saracchi",
+    "prenom": "Bottega",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 6,
+  "fields": {
+    "nom": "granducali et Gian Ambrogio et Gian Stefano Caroni (?), Jacques Bylivelt (Delft 1550 - Florence 1603) d'après des dessins de Bernardo Buontalenti (Florence 1523 - 1608)",
+    "prenom": "Botteghe",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 7,
+  "fields": {
+    "nom": "Hanns Anthony",
+    "prenom": "Lind,",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 8,
+  "fields": {
+    "nom": "- Werkstatt",
+    "prenom": "Saracchi",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 9,
+  "fields": {
+    "nom": "Stefano Caroni",
+    "prenom": "Gian",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 10,
+  "fields": {
+    "nom": "mexicaine (?) et espagnole",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 11,
+  "fields": {
+    "nom": "I. Bräm",
+    "prenom": "Leonhard",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 12,
+  "fields": {
+    "nom": "ibérique et sri lankaise",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 13,
+  "fields": {
+    "nom": "Umbach",
+    "prenom": "Leonhard",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 14,
+  "fields": {
+    "nom": "Jamnitzer, Werkstatt",
+    "prenom": "Wenzel",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 15,
+  "fields": {
+    "nom": "Toutain",
+    "prenom": "Richard",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 16,
+  "fields": {
+    "nom": "Jamnitzer",
+    "prenom": "Christoph",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 17,
+  "fields": {
+    "nom": "Schmidt",
+    "prenom": "Nikolaus",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 18,
+  "fields": {
+    "nom": "Fontana",
+    "prenom": "Annibale",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 19,
+  "fields": {
+    "nom": "Miseroni",
+    "prenom": "Girolamo",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 20,
+  "fields": {
+    "nom": "Antiquité tardive ou byzantine (vase)",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 21,
+  "fields": {
+    "nom": "ou française (adaptation et montage)",
+    "prenom": "sud-allemande",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 22,
+  "fields": {
+    "nom": "Miseroni",
+    "prenom": "Ottavio",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 23,
+  "fields": {
+    "nom": "Milan",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 24,
+  "fields": {
+    "nom": "agate, or, émail, diamants, rubis, émeraudes, perles",
+    "prenom": "Sardonyx,",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 25,
+  "fields": {
+    "nom": "Allemagne ou Espagne",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 26,
+  "fields": {
+    "nom": "Miseroni",
+    "prenom": "Gasparo",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 27,
+  "fields": {
+    "nom": "Fribourg-en-Brisgau",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 28,
+  "fields": {
+    "nom": "(?)",
+    "prenom": "Munich",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 29,
+  "fields": {
+    "nom": "Venise",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 30,
+  "fields": {
+    "nom": "chinoise (dynastie Ming)",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 31,
+  "fields": {
+    "nom": "ibérique",
+    "prenom": "",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 32,
+  "fields": {
+    "nom": "français ou allemand",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 33,
+  "fields": {
+    "nom": "Italie",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 34,
+  "fields": {
+    "nom": "Augsbourg",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 35,
+  "fields": {
+    "nom": "Lencker",
+    "prenom": "Christoph",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 36,
+  "fields": {
+    "nom": "Zechel",
+    "prenom": "Johann",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 37,
+  "fields": {
+    "nom": "II. Degen",
+    "prenom": "Endris",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 38,
+  "fields": {
+    "nom": "Schweinberger",
+    "prenom": "Anton",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 39,
+  "fields": {
+    "nom": "Allemagne",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 40,
+  "fields": {
+    "nom": "Nové Hrady",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 41,
+  "fields": {
+    "nom": "Saxe ou Bohème",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.artiste",
+  "pk": 42,
+  "fields": {
+    "nom": "Bohème",
+    "prenom": "?",
+    "pseudonyme": "",
+    "role": ""
+  }
+},
+{
+  "model": "artabase.lieudeconservation",
+  "pk": 1,
+  "fields": {
+    "nom_collection": "Palais Pitti",
+    "nom_lieu": "Palais Pitti",
+    "adresse_lieu": "",
+    "code_postal": "",
+    "site_web": "",
+    "pays": null
+  }
+},
+{
+  "model": "artabase.lieudeconservation",
+  "pk": 2,
+  "fields": {
+    "nom_collection": "Château de Skokloster",
+    "nom_lieu": "Château de Skokloster",
+    "adresse_lieu": "",
+    "code_postal": "",
+    "site_web": "",
+    "pays": null
+  }
+},
+{
+  "model": "artabase.lieudeconservation",
+  "pk": 3,
+  "fields": {
+    "nom_collection": "Kunsthistorisches Museum, Kunstkammer",
+    "nom_lieu": "Kunsthistorisches Museum, Kunstkammer",
+    "adresse_lieu": "",
+    "code_postal": "",
+    "site_web": "",
+    "pays": null
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 1,
+  "fields": {
+    "type_materiau": "Agate",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 2,
+  "fields": {
+    "type_materiau": "Agate mousse",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 3,
+  "fields": {
+    "type_materiau": "Albatre",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 4,
+  "fields": {
+    "type_materiau": "Amethyste",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 5,
+  "fields": {
+    "type_materiau": "Ambre",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 6,
+  "fields": {
+    "type_materiau": "Calcedoine",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 7,
+  "fields": {
+    "type_materiau": "Argent",
+    "catego_materiau": "Metaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 8,
+  "fields": {
+    "type_materiau": "Bronze",
+    "catego_materiau": "Metaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 9,
+  "fields": {
+    "type_materiau": "Cuivre",
+    "catego_materiau": "Metaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 10,
+  "fields": {
+    "type_materiau": "Etain",
+    "catego_materiau": "Metaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 11,
+  "fields": {
+    "type_materiau": "Or",
+    "catego_materiau": "Metaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 12,
+  "fields": {
+    "type_materiau": "Vermeil",
+    "catego_materiau": "Metaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 13,
+  "fields": {
+    "type_materiau": "Bezoard",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 14,
+  "fields": {
+    "type_materiau": "Coquillage",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 15,
+  "fields": {
+    "type_materiau": "Corne de chevre/bouc",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 16,
+  "fields": {
+    "type_materiau": "Corne de licorne (narval)",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 17,
+  "fields": {
+    "type_materiau": "Corne de rhinoceros",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 18,
+  "fields": {
+    "type_materiau": "Ecaille de tortue",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 19,
+  "fields": {
+    "type_materiau": "Griffon (corne)",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 20,
+  "fields": {
+    "type_materiau": "Ivoire",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 21,
+  "fields": {
+    "type_materiau": "Langue de serpent (dents de poisson)",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 22,
+  "fields": {
+    "type_materiau": "Nacre",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 23,
+  "fields": {
+    "type_materiau": "Nautile",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 24,
+  "fields": {
+    "type_materiau": "Oeuf d'autruche",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 25,
+  "fields": {
+    "type_materiau": "Perle",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 26,
+  "fields": {
+    "type_materiau": "Bois de ronce",
+    "catego_materiau": "Vegetaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 27,
+  "fields": {
+    "type_materiau": "Buis",
+    "catego_materiau": "Vegetaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 28,
+  "fields": {
+    "type_materiau": "Chene",
+    "catego_materiau": "Vegetaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 29,
+  "fields": {
+    "type_materiau": "Corail",
+    "catego_materiau": "Vegetaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 30,
+  "fields": {
+    "type_materiau": "Erable",
+    "catego_materiau": "Vegetaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 31,
+  "fields": {
+    "type_materiau": "Ebene",
+    "catego_materiau": "Vegetaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 32,
+  "fields": {
+    "type_materiau": "Noix de coco",
+    "catego_materiau": "Vegetaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 33,
+  "fields": {
+    "type_materiau": "Noix des Seychelles",
+    "catego_materiau": "Vegetaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 34,
+  "fields": {
+    "type_materiau": "Noyer",
+    "catego_materiau": "Vegetaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 35,
+  "fields": {
+    "type_materiau": "Olivier",
+    "catego_materiau": "Vegetaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 36,
+  "fields": {
+    "type_materiau": "Atelier de Palissy (+suiveurs)",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 37,
+  "fields": {
+    "type_materiau": "Atelier de Masseot",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 38,
+  "fields": {
+    "type_materiau": "Abanesque",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 39,
+  "fields": {
+    "type_materiau": "Ceramique Deruta",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 40,
+  "fields": {
+    "type_materiau": "Ceramique St Porchaire",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 41,
+  "fields": {
+    "type_materiau": "Emaux de Limoges",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 42,
+  "fields": {
+    "type_materiau": "Gres de Puisaye",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 43,
+  "fields": {
+    "type_materiau": "Majolique",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 44,
+  "fields": {
+    "type_materiau": "Porcelaine (Asie)",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 45,
+  "fields": {
+    "type_materiau": "Saintonge",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 46,
+  "fields": {
+    "type_materiau": "Verre de Venise",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 47,
+  "fields": {
+    "type_materiau": "Verre français",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 48,
+  "fields": {
+    "type_materiau": "Sucre",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 49,
+  "fields": {
+    "type_materiau": "Citrine",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 50,
+  "fields": {
+    "type_materiau": "Cornaline",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 51,
+  "fields": {
+    "type_materiau": "Cristal de roche",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 52,
+  "fields": {
+    "type_materiau": "Heliotrope",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 53,
+  "fields": {
+    "type_materiau": "Jade",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 54,
+  "fields": {
+    "type_materiau": "Jaspe (sanguin)",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 55,
+  "fields": {
+    "type_materiau": "Lapis lazuli",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 56,
+  "fields": {
+    "type_materiau": "Marbre",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 57,
+  "fields": {
+    "type_materiau": "Nephrite",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 58,
+  "fields": {
+    "type_materiau": "Omphacite",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 59,
+  "fields": {
+    "type_materiau": "Onyx",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 60,
+  "fields": {
+    "type_materiau": "Opale",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 61,
+  "fields": {
+    "type_materiau": "Prase",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 62,
+  "fields": {
+    "type_materiau": "Quartz fume",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 63,
+  "fields": {
+    "type_materiau": "Sardoine",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 64,
+  "fields": {
+    "type_materiau": "Serpentine",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 65,
+  "fields": {
+    "type_materiau": "Rubis",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 66,
+  "fields": {
+    "type_materiau": "Email",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 67,
+  "fields": {
+    "type_materiau": "Coquille de nautile",
+    "catego_materiau": "Animaux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 68,
+  "fields": {
+    "type_materiau": "Diamants",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 69,
+  "fields": {
+    "type_materiau": "Emeraudes",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 70,
+  "fields": {
+    "type_materiau": "Grenat",
+    "catego_materiau": "Mineraux"
+  }
+},
+{
+  "model": "artabase.materiau",
+  "pk": 71,
+  "fields": {
+    "type_materiau": "Camés",
+    "catego_materiau": "Manufactures"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 1,
+  "fields": {
+    "type_typologie": "Aiguiere",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 2,
+  "fields": {
+    "type_typologie": "Barille",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 3,
+  "fields": {
+    "type_typologie": "Bouteille",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 4,
+  "fields": {
+    "type_typologie": "Burette",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 5,
+  "fields": {
+    "type_typologie": "Coquille",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 6,
+  "fields": {
+    "type_typologie": "Coupe",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 7,
+  "fields": {
+    "type_typologie": "Flacon",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 8,
+  "fields": {
+    "type_typologie": "Gobelet",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 9,
+  "fields": {
+    "type_typologie": "Pot (a vin)",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 10,
+  "fields": {
+    "type_typologie": "Tasse",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 11,
+  "fields": {
+    "type_typologie": "Vase",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 12,
+  "fields": {
+    "type_typologie": "Vaisceau",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 13,
+  "fields": {
+    "type_typologie": "Verre",
+    "catego_typologie": "Vaisselle a boire"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 14,
+  "fields": {
+    "type_typologie": "Assiette",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 15,
+  "fields": {
+    "type_typologie": "Cadenas",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 16,
+  "fields": {
+    "type_typologie": "Cassolette",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 17,
+  "fields": {
+    "type_typologie": "Coquetier",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 18,
+  "fields": {
+    "type_typologie": "Corbeille",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 19,
+  "fields": {
+    "type_typologie": "Couteau",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 20,
+  "fields": {
+    "type_typologie": "Cuillere",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 21,
+  "fields": {
+    "type_typologie": "Drageoir",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 22,
+  "fields": {
+    "type_typologie": "Ecuelle",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 23,
+  "fields": {
+    "type_typologie": "Fourchette",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 24,
+  "fields": {
+    "type_typologie": "Mande",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 25,
+  "fields": {
+    "type_typologie": "Navette a dragees",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 26,
+  "fields": {
+    "type_typologie": "Nef",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 27,
+  "fields": {
+    "type_typologie": "Pince a sucre",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 28,
+  "fields": {
+    "type_typologie": "Plat",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 29,
+  "fields": {
+    "type_typologie": "Saliere",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 30,
+  "fields": {
+    "type_typologie": "Tranchoirs",
+    "catego_typologie": "Vaisselle a manger"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 31,
+  "fields": {
+    "type_typologie": "Bezoard",
+    "catego_typologie": "Vaisselle anti-poison"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 32,
+  "fields": {
+    "type_typologie": "Corne de licorne",
+    "catego_typologie": "Vaisselle anti-poison"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 33,
+  "fields": {
+    "type_typologie": "Languier",
+    "catego_typologie": "Vaisselle anti-poison"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 34,
+  "fields": {
+    "type_typologie": "Aiguiere",
+    "catego_typologie": "Vaisselle de toilette"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 35,
+  "fields": {
+    "type_typologie": "Buyre",
+    "catego_typologie": "Vaisselle de toilette"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 36,
+  "fields": {
+    "type_typologie": "Bassin",
+    "catego_typologie": "Vaisselle de toilette"
+  }
+},
+{
+  "model": "artabase.typologie",
+  "pk": 37,
+  "fields": {
+    "type_typologie": "Trophee",
+    "catego_typologie": "Vaisselle d'exposition"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 1,
+  "fields": {
+    "type_decor": "marin"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 2,
+  "fields": {
+    "type_decor": "végétal"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 3,
+  "fields": {
+    "type_decor": "humain"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 4,
+  "fields": {
+    "type_decor": "animal fantastique"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 5,
+  "fields": {
+    "type_decor": "femme"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 6,
+  "fields": {
+    "type_decor": "antique"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 7,
+  "fields": {
+    "type_decor": "homme"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 8,
+  "fields": {
+    "type_decor": "animal  sauvage"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 9,
+  "fields": {
+    "type_decor": "animal domestique"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 10,
+  "fields": {
+    "type_decor": "littérature antique"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 11,
+  "fields": {
+    "type_decor": "zodiaque"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 12,
+  "fields": {
+    "type_decor": "grottesque"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 13,
+  "fields": {
+    "type_decor": "monstre"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 14,
+  "fields": {
+    "type_decor": "végétaux"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 15,
+  "fields": {
+    "type_decor": "putti"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 16,
+  "fields": {
+    "type_decor": "mythologie greco-romaine"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 17,
+  "fields": {
+    "type_decor": "animal sauvage"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 18,
+  "fields": {
+    "type_decor": "gorttesque"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 19,
+  "fields": {
+    "type_decor": "asiatique"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 20,
+  "fields": {
+    "type_decor": "antiqu"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 21,
+  "fields": {
+    "type_decor": "Kunstkammer, 6849"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 22,
+  "fields": {
+    "type_decor": "Karl von Österreich, Sohn des Tiroler Landesfürsten Erzherzog Ferdinands II. von Habsbourg et Philippine Welser (1560 - 1618)"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 23,
+  "fields": {
+    "type_decor": "profane"
+  }
+},
+{
+  "model": "artabase.decor",
+  "pk": 24,
+  "fields": {
+    "type_decor": "allégorie"
+  }
+},
+{
+  "model": "artabase.licence",
+  "pk": 1,
+  "fields": {
+    "diff_licence": "Null"
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 1,
+  "fields": {
+    "nom_oeuvre": "Vase avec couvercle",
+    "date_creation": "1626",
+    "source": "https://www.uffizi.it/en/artworks/ivory-coburg-vase",
+    "pays_de_provenance": null,
+    "n_inventaire": "Bargello Avori 1879 n° 59",
+    "regne": "Null",
+    "iconographie": "marin ; végétal ; humain",
+    "note": "Sous le socle, dans trois cercles concentriques : MARCVS - HEIDEN - COBURGENSIS - FRANCVS - FE; GLORIA IN EXCELSIS DEO; IN - YEAR - 1626  Ce vase monumental présente une élégante base ajourée. La partie supérieure est ornée de côtes horizontales saillantes et, verticalement, d'incisions hélicoïdales. Le couvercle est surmonté d'un fleuron ouvragé composé d'une lanterne ajourée finement perforée, coiffée d'un dôme sphérique aplati et incliné. À l'intérieur se trouve un médaillon orné de deux blasons : à l'avers, les armoiries de la maison de Saxe entourées des initiales du duc de Cobourg, Johann Casimir ; au revers, les armoiries de la maison de Brunswick avec les initiales de Margarethe von Braunschweig-Lüneburg, fille du duc Wilhelm von Braunschweig-Lüneburg, épouse de Johann Casimir en 1599. La lanterne est surmontée d'un somptueux bouquet de fleurs et d'un putto chevauchant un dauphin, fixé sur une tige lui permettant de tourner sur elle-même comme une girouette. Ce magnifique spécimen fait partie d'un ensemble de vases en ivoire exceptionnels et fragiles, envoyés à Florence en 1633 par le prince Mattias de Médicis après la conquête et le sac de Cobourg, en Bavière, par l'armée impériale catholique. Comme les autres vases de cet ensemble, il porte sous son pied la date de 1626 et la signature de son créateur, Marcus Heiden, le plus important tourneur d'ivoire de l'époque baroque, avec son disciple Johann Eisenberg. Tous ces vases furent réalisés entre 1623 et 1628 pour le duc Jean Casimir de Saxe-Cobourg, à la cour duquel Heiden exerçait les fonctions de tourneur et d'expert en artifices pyrotechniques. Les informations relatives à sa formation sont fragmentaires ; elle se déroula probablement dans l'atelier du tourneur Jakob Zeller à Dresde, ville où l'art du tournage de l'ivoire connut un essor important à partir de la fin du XVIe siècle. De 1623 à 1633, Heiden travailla pour Jean Casimir à Cobourg. Après la mort du duc, il s'installa d'abord à Eisenach, à la cour de Johann Ernst, le frère de Johann Casimir, puis en 1638 à Weimar, où il fut engagé comme tourneur de la cour par le duc Guillaume IV de Saxe-Weimar. De par ses dimensions et sa complexité structurelle, ce vase compte parmi les pièces les plus spectaculaires de Marcus Heiden. Si, d'une part, les pieds ornés de masques évoquent encore l'art de l'orfèvrerie du siècle précédent, d'autre part, les formes excentriques de ce précieux récipient et l'exubérance décorative s'inscrivent dans le style baroque. La richesse des ornements se conjugue ici à l'illusion d'un équilibre précaire, rendu par le jeu subtil des disques en zigzag superposés sur le pied et la légère courbure du corps du vase, qui épouse la forme naturelle de la défense d'éléphant.",
+    "lieu_conservation": 1,
+    "artistes": [
+      1
+    ],
+    "materiaux": [
+      20
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      1,
+      2,
+      3
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 2,
+  "fields": {
+    "nom_oeuvre": "Double tasse",
+    "date_creation": "XVe siècle (mont, seconde moitié du XVe siècle)",
+    "source": "https://www.uffizi.it/en/artworks/double-cup",
+    "pays_de_provenance": null,
+    "n_inventaire": "Gemme 1921, n° 800",
+    "regne": "Null",
+    "iconographie": "végétal",
+    "note": "Inscriptions ·LAV·R·MED· (sur la partie inférieure du gobelet)  Le corps du vase se compose de deux coupes en jaspe : la coupe inférieure, d'une qualité exceptionnelle, est réalisée en jaspe vert foncé et brun brillant aux reflets dorés ; la coupe supérieure présente des veines blanches, grises et rouges. L'œuvre repose sur un pied circulaire orné d'un élégant décor en forme de capsule, divisant sa surface en neuf segments. Ces segments sont décorés des armoiries des Médicis, notamment de la boule et de l'emblème de l'anneau à pointe de diamant. Des motifs plats similaires se retrouvent sur le pied et le col. Un liseré d'argent, bordé d'un décor en forme de capsule, dissimule le pourtour des coupes. Le couvercle, également en argent, porte l'emblème de l'anneau à pointe de diamant qui enserre une sphère ornée des boules des armoiries des Médicis, initialement en émail rouge et bleu. L'histoire des éléments en jaspe du vase est complexe. Autrefois considérés comme anciens, ils sont aujourd'hui attribués, avec la monture, à un atelier florentin du XVe siècle. En particulier, les parties en argent furent assurément réalisées après 1465, comme en témoigne la reproduction à plusieurs reprises, sur la sphère, de la boule bleue ornée de trois bleuets d'or, figure héraldique ajoutée aux armoiries des Médicis la même année, octroyée par le roi Louis XI de France à Piero de' Medici et à ses héritiers. La splendide coupe double ne figure pas parmi les pièces en jaspe décrites sommairement dans les inventaires des Médicis du XVe siècle. Cependant, la présence de l'inscription « ·LAV·R·MED· » sur la partie inférieure de la coupe confirme que l'œuvre appartenait à la collection de Laurent le Magnifique, conservée au palais familial jusqu'à l'expulsion des Médicis de Florence en 1494, date à laquelle de nombreux trésors laurentiens furent dispersés. Comme d'autres vases Médicis en pierres semi-précieuses, celle-ci fut également rapportée à Florence par le pape Clément VII (Giulio de' Medici, fils naturel de Giuliano), qui la transforma en reliquaire et en fit don à la basilique San Lorenzo en 1532. Elle fut conservée dans la tribune des reliques, construite par Michel-Ange, au sein de l'église florentine jusqu'en 1785, date à laquelle le grand-duc de Toscane, Pierre-Léopold, la fit transférer au Cabinet des gemmes de la Galerie des Offices.",
+    "lieu_conservation": 1,
+    "artistes": [
+      2
+    ],
+    "materiaux": [
+      7,
+      41,
+      54
+    ],
+    "typologies": [
+      10
+    ],
+    "tags": [],
+    "decors": [
+      2
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 3,
+  "fields": {
+    "nom_oeuvre": "Vase à deux anses et couvercle",
+    "date_creation": "Fin du XIVe siècle (vase) ; 1463-1465 (monture)",
+    "source": "https://www.uffizi.it/en/artworks/vase-lorenzo-the-magnificent",
+    "pays_de_provenance": null,
+    "n_inventaire": "Gemme 1921, n° 772",
+    "regne": "Null",
+    "iconographie": "végétal",
+    "note": "Inscriptions LAV·R·MED· (sur le corps du vase)  Ce vase à deux anses, taillé dans un seul bloc de jaspe rouge, repose sur un socle circulaire en argent, orné d'un grand décor de cannelures opposées et d'inserts en émail translucide à motifs végétaux et floraux. La monture du couvercle, également en argent, représente la bague de diamants et trois plumes liées par un parchemin portant l'inscription « SEMPER », emblème utilisé par les membres de la famille Médicis depuis le milieu du XVe siècle. Le couvercle est surmonté d'un globe terrestre mobile, orné de boules en émail rouge, référence héraldique évidente aux armoiries des Médicis, sous un élément représentant à nouveau la bague de diamants. Le vase porte la marque « ·LAV·R·MED· », initiales de Laurent de Médicis, dit le Magnifique. Cette pièce a été identifiée comme étant le « pichet en jaspe avec couvercle, plaqué argent », mentionné parmi les possessions de Piero de' Medici en 1456. On trouve une description plus détaillée du vase dans l'inventaire dressé à la mort de Laurent le Magnifique (1492), où sa valeur est estimée à la somme considérable de 600 florins. Après l'exil des Médicis de Florence en 1494, le vase finit par appartenir à la famille Tornabuoni, à la tête de la branche romaine de la banque des Médicis. Il fut apporté à Rome en 1495, avec d'autres objets précieux provenant des biens de Laurent le Magnifique, et fut probablement récupéré par le pape Clément VII, puisqu'il est mentionné dans un groupe de vases ayant appartenu au Magnifique et transformés en Lipsanoteche (vases reliquaires), et donnés par le pape à la basilique San Lorenzo de Florence en 1532. Le vase resta dans la Tribuna delle Reliquie, une partie de l'église conçue par Michel-Ange, jusqu'en 1785, date à laquelle il fut transféré à la Galerie des Offices avec vingt-neuf autres vases en pietra dura, avant d'être déplacé au Trésor des Grands-Ducs en 1921. La forme du vase en jaspe rouge semble le rattacher à des exemples vénitiens similaires du XIVe siècle, tandis que la monture a été attribuée à la communauté artistique florentine et peut être datée d'environ 1460-1465.",
+    "lieu_conservation": 1,
+    "artistes": [
+      3,
+      4
+    ],
+    "materiaux": [
+      7,
+      11,
+      41,
+      54
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      2
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 4,
+  "fields": {
+    "nom_oeuvre": "Vase à couvercle en forme de dragon",
+    "date_creation": "Dernier quart du XVIe siècle (avant 1589)",
+    "source": "https://www.uffizi.it/en/artworks/vase-dragon",
+    "pays_de_provenance": null,
+    "n_inventaire": "Gemme 1921 n° 493",
+    "regne": "Null",
+    "iconographie": "animal fantastique",
+    "note": "Le vase repose sur un pied circulaire orné d'une bande d'or gravée et de grappes émaillées, décorées de trois perles et de trois rubis. Le pied, articulé par deux articulations en or et orné de motifs floraux en émaux opaques et translucides, soutient une coupe en forme de coquillage surmontée d'un couvercle finement ouvragé en forme de dragon. La tête, les ailes et la queue sont sculptées sur tout le pourtour et fixées au corps par des ligatures en or. Le dos du dragon est orné en relief d'un autre animal fantastique, semblable à un dauphin, qui sert également de poignée pour le couvercle.   Cette pièce est mentionnée pour la première fois dans l'inventaire de la Tribune des Offices datant de 1589, où elle est décrite comme « un vase en jaspe oriental, dont le couvercle représente un dragon, le cou, les ailes et la queue étant intégrés au vase, et un dauphin au centre du couvercle, son pied reposant sur le pied. Le tout est orné d'or émaillé, avec huit rubis et six perles sur le couvercle, huit rubis et quatre perles sur le pied, et quatre autres rubis sur le pied ». À l'instar d'autres objets précieux en marqueterie de pierres dures appartenant à la collection Médicis, ce vase était placé dans l'un des deux cabinets secrets s'ouvrant le long des murs latéraux de la Tribune, véritable caverne d'Ali Baba des Médicis. Il demeura dans ce somptueux écrin jusqu'en 1780-1782, date à laquelle il fut transféré dans la nouvelle Collection de gemmes, devenue depuis la Salle des Miniatures, située dans la dernière salle, en direction de l'Arno, dans le premier couloir de la Galerie. Cette élégante pièce est attribuée à l'atelier Saracchi de Milan. Experts en cristal et orfèvrerie, les frères Saracchi (Giovanni Ambrogio, Simone, Stefano, Michele et Raffaello) créaient des vases raffinés aux formes extravagantes d'oiseaux, de poissons et d'animaux fantastiques, très appréciés dans les cours italiennes des Gonzague, des Médicis et des Savoie. Outre cette pièce, le trésor des Grands-Ducs renferme d'autres exemples provenant du même atelier, dont plusieurs furent probablement réalisés à l'occasion du mariage de Ferdinand Ier et de Christine de Lorraine.",
+    "lieu_conservation": 1,
+    "artistes": [
+      5
+    ],
+    "materiaux": [
+      11,
+      25,
+      54
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      4
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 5,
+  "fields": {
+    "nom_oeuvre": "Vase",
+    "date_creation": "1583 - 1584",
+    "source": "https://www.uffizi.it/en/artworks/flask-buontalenti",
+    "pays_de_provenance": null,
+    "n_inventaire": "Gemme 1921, n° 802",
+    "regne": "Null",
+    "iconographie": null,
+    "note": "Le vase, un chef-d'œuvre des ateliers du Casino di San Marco, fondés par Francesco Ier de Médicis dans la seconde moitié du XVIe siècle, est composé de cinq pièces de lapis-lazuli d'une qualité exceptionnelle qui forment le pied, le corps, le col (divisé en deux) et le couvercle. Sur le socle, la date « 1583 » est gravée à côté des initiales de Francesco, « FM », et des armoiries des Médicis, indiquant l’achèvement de la partie en pierre – probablement l’œuvre des talentueux sculpteurs milanais Gian Ambrogio et Gian Stefano Caroni, appelés à Florence en 1572. Ces sculpteurs travaillèrent d’après des dessins de Bernardo Buontalenti, comme en témoigne le dessin conservé dans la Collection d’estampes et de dessins des Offices (inv. n° 694 Orn), qui présente l’idée principale de l’objet : deux anses formées de deux sphinx ailés et à queue de poisson, à réaliser en relief. Cependant, décidant d’apporter quelques modifications, les sculpteurs créèrent des feuilles d’où émerge le corps du vase en relief, tandis que le décor dessiné par Buontalenti et prévu pour la bande du corps est absent. Les reflets dorés du lapis-lazuli, créés à l'aide de gravures sur pyrite, ont peut-être inspiré le support élaboré en or émaillé qui complète les figures des deux sphinx ailés, avec de longs cous et des têtes en or émaillé qui, comme les bandes sur le pied et le couvercle, sont l'œuvre de l'orfèvre néerlandais Jacques Bylivelt, créateur de la couronne grand-ducale, qui livra l'objet fini le 16 mars 1584. Le vase figurait déjà dans l'inventaire de la Tribuna degli Uffizi en 1589 et en 1753, il est décrit avec sa monture intacte, bien que diverses pièces précieuses aient été volées par la suite par le premier conservateur des Galeries, Giuseppe Bianchi, entraînant des dommages à de nombreux objets précieux du Trésor, avant d'être découvert en 1768.",
+    "lieu_conservation": 1,
+    "artistes": [
+      6
+    ],
+    "materiaux": [
+      9,
+      11,
+      55
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": []
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 6,
+  "fields": {
+    "nom_oeuvre": "Trophée Turbo",
+    "date_creation": "1589 – 1634",
+    "source": "https://samlingar.shm.se/object/B497B343-4867-4FB6-8B0E-5CCD3D0DF81C",
+    "pays_de_provenance": null,
+    "n_inventaire": "63_SKO",
+    "regne": "Null",
+    "iconographie": "femme ; animal fantastique ; marin",
+    "note": "Fabricant : Hanns Anthony Lind, Nuremberg, actif de 1589 à 1634. Coquillage turbo asymétrique, la couche extérieure retirée, argent doré et poli. Monture moulée ornée de figures grotesques : sirène, queue de dauphin à l'arrière. Reposant sur un os de cygne et un haut pied hexagonal, le couvercle présente la partie supérieure d'une figure féminine nue tenant un serpent dans sa main gauche. Cette figure tenait auparavant un objet dans sa main droite, probablement un miroir, qui, avec le serpent, constitue un attribut de la Prudence. La figure féminine est fixée par deux vis et écrous. Toutes les parties en argent (à l'exception de la monture autour de l'embouchure du coquillage) ont été redorées, probablement au XIXe siècle. Poinçons : Monogramme HTL - Hanns Anthony Lind (Rosenberg 4059 - voir référence bibliographique ci-dessous), N ; Nuremberg",
+    "lieu_conservation": 2,
+    "artistes": [
+      7
+    ],
+    "materiaux": [
+      7,
+      14
+    ],
+    "typologies": [
+      37
+    ],
+    "tags": [],
+    "decors": [
+      1,
+      4,
+      5
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 7,
+  "fields": {
+    "nom_oeuvre": "Vase ornemental en forme de dragon",
+    "date_creation": "v. 1590",
+    "source": "https://www.khm.at/en/artworks/ornamental-vessel-in-the-form-of-a-dragon-86071",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1623",
+    "regne": "Null",
+    "iconographie": "animal fantastique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      8
+    ],
+    "materiaux": [
+      6,
+      11,
+      25,
+      65,
+      66
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      4
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 8,
+  "fields": {
+    "nom_oeuvre": "Vase en lapis-lazuli",
+    "date_creation": "vers 1575/76-1581",
+    "source": "https://www.khm.at/en/artworks/lapis-lazuli-vessel-86103",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1655",
+    "regne": "Null",
+    "iconographie": "antique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      9
+    ],
+    "materiaux": [
+      11,
+      55,
+      66
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      6
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 9,
+  "fields": {
+    "nom_oeuvre": "Navire sous forme de bateau",
+    "date_creation": "vers 1600",
+    "source": "https://www.khm.at/en/artworks/vessel-in-the-form-of-a-ship-87087",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 888",
+    "regne": "Null",
+    "iconographie": "marin",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      10
+    ],
+    "materiaux": [
+      11,
+      32,
+      66
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 10,
+  "fields": {
+    "nom_oeuvre": "Coupe Tête de Fou",
+    "date_creation": "1556",
+    "source": "https://www.khm.at/en/artworks/fool-s-head-cup-87110",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 911",
+    "regne": "Null",
+    "iconographie": "homme",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      11
+    ],
+    "materiaux": [
+      7,
+      32
+    ],
+    "typologies": [
+      6
+    ],
+    "tags": [],
+    "decors": [
+      7
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 11,
+  "fields": {
+    "nom_oeuvre": "Navire",
+    "date_creation": "seconde moitié du XVIe siècle",
+    "source": "https://www.khm.at/en/artworks/vessel-87112",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 913",
+    "regne": "Null",
+    "iconographie": "animal  sauvage ; végétal",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      12
+    ],
+    "materiaux": [
+      7,
+      13,
+      17,
+      32
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      2,
+      8
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 12,
+  "fields": {
+    "nom_oeuvre": "L'homme en pèlerin de Saint Jacques",
+    "date_creation": "v. 1590-1594",
+    "source": "https://www.khm.at/en/artworks/man-as-st-james-pilgrim-87258",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1059",
+    "regne": "Null",
+    "iconographie": "homme",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      13
+    ],
+    "materiaux": [
+      7
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      7
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 13,
+  "fields": {
+    "nom_oeuvre": "Récipient à boire en forme de poule",
+    "date_creation": "fin XVIe siècle",
+    "source": "https://www.khm.at/en/artworks/drinking-vessel-in-the-form-of-a-hen-87259",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1060",
+    "regne": "Null",
+    "iconographie": "animal domestique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      14
+    ],
+    "materiaux": [
+      7,
+      66,
+      67
+    ],
+    "typologies": [
+      6
+    ],
+    "tags": [],
+    "decors": [
+      9
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 14,
+  "fields": {
+    "nom_oeuvre": "Femme avec enfant en pèlerins de Saint-Jacques",
+    "date_creation": "v. 1590-1594",
+    "source": "https://www.khm.at/en/artworks/woman-with-child-as-st-james-pilgrims-87263",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1064",
+    "regne": "Null",
+    "iconographie": "femme",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      13
+    ],
+    "materiaux": [
+      7
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      5
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 15,
+  "fields": {
+    "nom_oeuvre": "Aiguière ornementale, également appelée aiguière en onyx",
+    "date_creation": "1570",
+    "source": "https://www.khm.at/en/artworks/ornamental-ewer-so-called-onyx-ewer-87295",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1096",
+    "regne": "Null",
+    "iconographie": "animal domestique ; antique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      15
+    ],
+    "materiaux": [
+      1,
+      11,
+      25,
+      63,
+      65,
+      66,
+      68,
+      69
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      6,
+      9
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 16,
+  "fields": {
+    "nom_oeuvre": "Aiguière et bassin ornementaux, appelés ensemble Trionfi",
+    "date_creation": "vers 1601-02",
+    "source": "https://www.khm.at/en/artworks/ornamental-ewer-and-basin-so-called-trionfi-set-87303",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1104",
+    "regne": "Null",
+    "iconographie": "littérature antique",
+    "note": "Ici, le traditionnel service à aiguières et bassin utilisé à la table de la cour pour se laver les mains se métamorphose en une pièce maîtresse glorifiant l'empereur. La décoration, riche et complexe, s'inspire du poème allégorique « Les Triomphes » de Pétrarque. L'Éternité, qui couronne l'aiguière, triomphe de l'Amour, de la Chasteté, de la Mort, de la Gloire et du Temps.",
+    "lieu_conservation": 3,
+    "artistes": [
+      16
+    ],
+    "materiaux": [
+      7,
+      66
+    ],
+    "typologies": [
+      36
+    ],
+    "tags": [],
+    "decors": [
+      10
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 17,
+  "fields": {
+    "nom_oeuvre": "Aiguière",
+    "date_creation": "v. 1592",
+    "source": "https://www.khm.at/en/artworks/ornate-basin-with-ewer-ewer-87323",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1124",
+    "regne": "Null",
+    "iconographie": "femme ; animal fantastique ; marin",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      17
+    ],
+    "materiaux": [
+      7,
+      22,
+      25,
+      70
+    ],
+    "typologies": [
+      1
+    ],
+    "tags": [],
+    "decors": [
+      1,
+      4,
+      5
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 18,
+  "fields": {
+    "nom_oeuvre": "Aiguière et bassin ornementaux, appelés ensemble Trionfi",
+    "date_creation": "vers 1601-02",
+    "source": "https://www.khm.at/en/artworks/ornamental-ewer-and-basin-so-called-trionfi-set-87327",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1128",
+    "regne": "Null",
+    "iconographie": "littérature antique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      16
+    ],
+    "materiaux": [
+      7,
+      66
+    ],
+    "typologies": [
+      1
+    ],
+    "tags": [],
+    "decors": [
+      10
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 19,
+  "fields": {
+    "nom_oeuvre": "Bassin orné avec aiguière, Bassin",
+    "date_creation": "v. 1592",
+    "source": "https://www.khm.at/en/artworks/ornate-basin-with-ewer-basin-87337",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1138",
+    "regne": "Null",
+    "iconographie": "femme ; homme",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      17
+    ],
+    "materiaux": [
+      7,
+      22,
+      25,
+      70
+    ],
+    "typologies": [
+      36
+    ],
+    "tags": [],
+    "decors": [
+      5,
+      7
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 21,
+  "fields": {
+    "nom_oeuvre": "Récipient en forme de gourde de pèlerin",
+    "date_creation": "avant 1569",
+    "source": "https://www.khm.at/en/artworks/vessel-in-the-form-of-a-pilgrim-flask-87689",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1490",
+    "regne": "Null",
+    "iconographie": "zodiaque ; grottesque ; antique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      18
+    ],
+    "materiaux": [
+      11,
+      51,
+      66
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      6,
+      11,
+      12
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 22,
+  "fields": {
+    "nom_oeuvre": "Vase ornemental, appelé « poisson-dragon »",
+    "date_creation": "vers 1590",
+    "source": "https://www.khm.at/en/artworks/ornamental-vessel-so-called-fish-dragon-87694",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1495",
+    "regne": "Null",
+    "iconographie": "animal fantastique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      8
+    ],
+    "materiaux": [
+      11,
+      51,
+      66,
+      70
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      4
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 23,
+  "fields": {
+    "nom_oeuvre": "Aiguière à couvercle",
+    "date_creation": "fin XVIe siècle",
+    "source": "https://www.khm.at/en/artworks/lidded-ewer-87708",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1509",
+    "regne": "Null",
+    "iconographie": "femme ; marin ; monstre",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      19
+    ],
+    "materiaux": [
+      7,
+      11,
+      51,
+      65,
+      66
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      1,
+      5,
+      13
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 24,
+  "fields": {
+    "nom_oeuvre": "Tasse antique avec anse",
+    "date_creation": "vers 1600",
+    "source": "https://www.khm.at/en/artworks/cup-with-handle-87813",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1808",
+    "regne": "Null",
+    "iconographie": "femme ; monstre",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      20,
+      21
+    ],
+    "materiaux": [
+      11,
+      59,
+      66
+    ],
+    "typologies": [
+      10
+    ],
+    "tags": [],
+    "decors": [
+      5,
+      13
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 25,
+  "fields": {
+    "nom_oeuvre": "Aiguière",
+    "date_creation": "vers 1588/1600",
+    "source": "https://www.khm.at/en/artworks/jug-87871",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 1866",
+    "regne": "Null",
+    "iconographie": "femme ; monstre ;  animal fantastique ; antique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      22
+    ],
+    "materiaux": [
+      6,
+      11
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      4,
+      5,
+      6,
+      13
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 26,
+  "fields": {
+    "nom_oeuvre": "Aiguière taillée dans un seul cristal, appelée œnochoé",
+    "date_creation": "2e moitié du XVIe siècle",
+    "source": "https://www.khm.at/en/artworks/ewer-cut-from-a-single-crystal-so-called-oinochoe-88230",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 2224",
+    "regne": "Null",
+    "iconographie": "antique ; végétaux",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      23
+    ],
+    "materiaux": [
+      7,
+      51
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      6,
+      14
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 27,
+  "fields": {
+    "nom_oeuvre": "Vase ornemental, appelé oiseau-dragon",
+    "date_creation": "vers 1575-1580",
+    "source": "https://www.khm.at/en/artworks/ornamental-vessel-so-called-dragon-bird-88237",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 2231",
+    "regne": "Null",
+    "iconographie": "animal fantastique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      8
+    ],
+    "materiaux": [
+      11,
+      51,
+      66,
+      69,
+      70,
+      71
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      4
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 28,
+  "fields": {
+    "nom_oeuvre": "Récipient à couvercle à deux poignées",
+    "date_creation": "v. 1580-1590",
+    "source": "https://www.khm.at/en/artworks/two-handled-lidded-vessel-88242",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 2236",
+    "regne": "Null",
+    "iconographie": "femme ; monstre",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      24
+    ],
+    "materiaux": [
+      11,
+      51,
+      66
+    ],
+    "typologies": [
+      28
+    ],
+    "tags": [],
+    "decors": [
+      5,
+      13
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 29,
+  "fields": {
+    "nom_oeuvre": "Aiguière taillée dans un seul cristal, appelée œnochoé",
+    "date_creation": "2e moitié XVIe siècle",
+    "source": "https://www.khm.at/en/artworks/ewer-cut-from-a-single-crystal-so-called-oinochoe-88290",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 2284",
+    "regne": "Null",
+    "iconographie": "végétal ; antique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      23
+    ],
+    "materiaux": [
+      11,
+      51,
+      65
+    ],
+    "typologies": [
+      1
+    ],
+    "tags": [],
+    "decors": [
+      2,
+      6
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 30,
+  "fields": {
+    "nom_oeuvre": "Vase ornemental à deux anses",
+    "date_creation": "vers 1600",
+    "source": "https://www.khm.at/en/artworks/two-handled-ornamental-vessel-88297",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 2291",
+    "regne": "Null",
+    "iconographie": "animal fantastique ; végétal",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      8
+    ],
+    "materiaux": [
+      7,
+      11,
+      51,
+      65,
+      66
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      2,
+      4
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 31,
+  "fields": {
+    "nom_oeuvre": "Aiguière à couvercle",
+    "date_creation": "fin XVIe siècle",
+    "source": "https://www.khm.at/en/artworks/lidded-ewer-88305",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 2299",
+    "regne": "Null",
+    "iconographie": "putti ; femme ; antique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      25
+    ],
+    "materiaux": [
+      7,
+      51
+    ],
+    "typologies": [
+      1
+    ],
+    "tags": [],
+    "decors": [
+      5,
+      6,
+      15
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 32,
+  "fields": {
+    "nom_oeuvre": "Vase à couvercle avec le Silène ivre",
+    "date_creation": "v. 1580-1590",
+    "source": "https://www.khm.at/en/artworks/lidded-vessel-with-the-drunken-silenus-88350",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 2344",
+    "regne": "Null",
+    "iconographie": "mythologie greco-romaine",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      8
+    ],
+    "materiaux": [
+      11,
+      51,
+      66
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      16
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 33,
+  "fields": {
+    "nom_oeuvre": "Aiguière",
+    "date_creation": "vers 1550/60",
+    "source": "https://www.khm.at/en/artworks/jug-88360",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 2354",
+    "regne": "Null",
+    "iconographie": "femme ; antique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      26
+    ],
+    "materiaux": [
+      11,
+      51,
+      66
+    ],
+    "typologies": [
+      1
+    ],
+    "tags": [],
+    "decors": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 34,
+  "fields": {
+    "nom_oeuvre": "Aiguière à anse en forme de serpent",
+    "date_creation": "fin XVIe siècle",
+    "source": "https://www.khm.at/en/artworks/ewer-with-handle-in-the-form-of-a-serpent-88371",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 2365",
+    "regne": "Null",
+    "iconographie": "animal sauvage ; gorttesque",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      27,
+      28
+    ],
+    "materiaux": [
+      11,
+      25,
+      51,
+      65,
+      66,
+      69
+    ],
+    "typologies": [
+      1
+    ],
+    "tags": [],
+    "decors": [
+      17,
+      18
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 35,
+  "fields": {
+    "nom_oeuvre": "_pics_89275_KK_3269_1",
+    "date_creation": "fin du XVe siècle / début du XVIe siècle",
+    "source": "https://www.khm.at/en/artworks/ewer-89275",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 3269",
+    "regne": "Null",
+    "iconographie": "végétal",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      29
+    ],
+    "materiaux": [
+      9,
+      66
+    ],
+    "typologies": [
+      1
+    ],
+    "tags": [],
+    "decors": [
+      2
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 36,
+  "fields": {
+    "nom_oeuvre": "Récipient à boire avec bézoard",
+    "date_creation": "vers 1600",
+    "source": "https://www.khm.at/en/artworks/drinking-vessel-with-bezoar-89751",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 3744",
+    "regne": "Null",
+    "iconographie": "asiatique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      30,
+      31
+    ],
+    "materiaux": [
+      7,
+      13,
+      17,
+      66
+    ],
+    "typologies": [
+      6
+    ],
+    "tags": [],
+    "decors": [
+      19
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 37,
+  "fields": {
+    "nom_oeuvre": "Vaisseau en forme de coquillage",
+    "date_creation": "fin XVIe siècle",
+    "source": "https://www.khm.at/en/artworks/shell-shaped-vessel-90103",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 4096",
+    "regne": "Null",
+    "iconographie": "femme ; homme ; antiqu",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      32
+    ],
+    "materiaux": [
+      7,
+      14
+    ],
+    "typologies": [
+      8
+    ],
+    "tags": [],
+    "decors": [
+      5,
+      7,
+      20
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 38,
+  "fields": {
+    "nom_oeuvre": "Aiguière avec anse",
+    "date_creation": "fin XVIe siècle",
+    "source": "https://www.khm.at/en/artworks/ewer-with-handle-90405",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 4398",
+    "regne": "Null",
+    "iconographie": "antique",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      33
+    ],
+    "materiaux": [
+      3
+    ],
+    "typologies": [
+      1
+    ],
+    "tags": [],
+    "decors": [
+      6
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 39,
+  "fields": {
+    "nom_oeuvre": "Aiguière à noix des Seychelles",
+    "date_creation": "fin XVIe siècle",
+    "source": "https://www.khm.at/en/artworks/ewer-with-seychelles-nut-92862",
+    "pays_de_provenance": null,
+    "n_inventaire": "antique ; femme ; monstre",
+    "regne": "Null",
+    "iconographie": "Kunstkammer, 6849",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      34
+    ],
+    "materiaux": [
+      7,
+      33
+    ],
+    "typologies": [
+      1
+    ],
+    "tags": [],
+    "decors": [
+      21
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 40,
+  "fields": {
+    "nom_oeuvre": "Ensign comme navire farfelu",
+    "date_creation": "vers 1590-1594",
+    "source": "https://www.khm.at/en/artworks/ensign-as-joke-vessel-92865",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 6852",
+    "regne": "Null",
+    "iconographie": "homme",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      35
+    ],
+    "materiaux": [
+      7
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      7
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 41,
+  "fields": {
+    "nom_oeuvre": "Récipient à boire en forme de hussard",
+    "date_creation": "vers 1582",
+    "source": "https://www.khm.at/en/artworks/drinking-vessel-in-the-form-of-a-hussar-92866",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 6853",
+    "regne": "Null",
+    "iconographie": null,
+    "note": "Le cabinet de curiosités de Ferdinand II du Tyrol renferme divers objets étroitement liés à l'archiduc. Parmi eux figurent son portrait en cire, son sceau et un vase à boire représentant son fils et héritier, Charles de Bourgau, en hussard. On pense que Ferdinand lui-même a réalisé le gobelet en verre à couvercle, dont la qualité laissait à désirer. C'est sans doute pour cette raison qu'il fut orné d'une monture en or et pierres précieuses d'une valeur inestimable.",
+    "lieu_conservation": 3,
+    "artistes": [
+      36
+    ],
+    "materiaux": [
+      7
+    ],
+    "typologies": [
+      6
+    ],
+    "tags": [],
+    "decors": [
+      22
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 42,
+  "fields": {
+    "nom_oeuvre": "Aiguière avec « corne de Triton »",
+    "date_creation": "v. 1580",
+    "source": "https://www.khm.at/en/artworks/ewer-with-triton-horn-92876",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 6863",
+    "regne": "Null",
+    "iconographie": "marin ; homme",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      37
+    ],
+    "materiaux": [
+      7,
+      14
+    ],
+    "typologies": [
+      1
+    ],
+    "tags": [],
+    "decors": [
+      1,
+      7
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 43,
+  "fields": {
+    "nom_oeuvre": "Aiguière décorative avec noix des Seychelles",
+    "date_creation": "1602",
+    "source": "https://www.khm.at/en/artworks/decorative-ewer-with-seychelles-nut-92885",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 6872",
+    "regne": "Null",
+    "iconographie": "mythologie greco-romaine ; marin",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      38
+    ],
+    "materiaux": [
+      7,
+      33
+    ],
+    "typologies": [
+      1
+    ],
+    "tags": [],
+    "decors": [
+      1,
+      16
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 44,
+  "fields": {
+    "nom_oeuvre": "Pichet en noix de coco",
+    "date_creation": "1638",
+    "source": "https://www.khm.at/en/artworks/coconut-jug-95060",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 9043",
+    "regne": "Null",
+    "iconographie": "homme ; femme ; profane",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      39
+    ],
+    "materiaux": [
+      7,
+      32
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      5,
+      7,
+      23
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 45,
+  "fields": {
+    "nom_oeuvre": "Verre à boire (Humpen) orné de représentations de la jeunesse et de l'âge",
+    "date_creation": "1599",
+    "source": "https://www.khm.at/en/artworks/drinking-glass-humpen-with-depictions-of-youth-and-age-96215",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 10197",
+    "regne": "Null",
+    "iconographie": "femme ; homme ; allégorie",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      40
+    ],
+    "materiaux": [
+      47
+    ],
+    "typologies": [
+      13
+    ],
+    "tags": [],
+    "decors": [
+      5,
+      7,
+      24
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 46,
+  "fields": {
+    "nom_oeuvre": "_pics_96246_KK_10228",
+    "date_creation": "1586",
+    "source": "https://www.khm.at/en/artworks/jug-with-leaf-decoration-96246",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 10228",
+    "regne": "Null",
+    "iconographie": "végétal",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      41
+    ],
+    "materiaux": [
+      10,
+      47,
+      66
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      2
+    ]
+  }
+},
+{
+  "model": "artabase.oeuvre",
+  "pk": 47,
+  "fields": {
+    "nom_oeuvre": "Pichet à motif d'oiseaux et de feuillage",
+    "date_creation": "1594",
+    "source": "https://www.khm.at/en/artworks/jug-with-birds-and-foliate-motif-96247",
+    "pays_de_provenance": null,
+    "n_inventaire": "Kunstkammer, 10229",
+    "regne": "Null",
+    "iconographie": "animal domestique ; végétal",
+    "note": "",
+    "lieu_conservation": 3,
+    "artistes": [
+      42
+    ],
+    "materiaux": [
+      10,
+      47,
+      66
+    ],
+    "typologies": [
+      11
+    ],
+    "tags": [],
+    "decors": [
+      2,
+      9
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 1,
+  "fields": {
+    "image": "image_oeuvre/1.avif",
+    "nom_image": "1688673291-6-intero",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\1688673291-6-intero.avif",
+    "date": "2026-04-29",
+    "taille": 94638,
+    "artiste": "Marcus Heiden",
+    "oeuvre": 1,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 2,
+  "fields": {
+    "image": "image_oeuvre/2.avif",
+    "nom_image": "1688679867-1553780050838495-13-doppia-coppa-princ",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\1688679867-1553780050838495-13-doppia-coppa-princ.avif",
+    "date": "2026-04-29",
+    "taille": 122968,
+    "artiste": "orfèvre florentin",
+    "oeuvre": 2,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 3,
+  "fields": {
+    "image": "image_oeuvre/3.avif",
+    "nom_image": "1688680107-1544713354555876-vaso-lorenzo-il-magnificointero",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\1688680107-1544713354555876-vaso-lorenzo-il-magnificointero.avif",
+    "date": "2026-04-29",
+    "taille": 223483,
+    "artiste": "Fabrication vénitienne, orfèvre florentin",
+    "oeuvre": 3,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 4,
+  "fields": {
+    "image": "image_oeuvre/4.avif",
+    "nom_image": "1688681405-1544712622142792-gemme-493-dragoprinc",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\1688681405-1544712622142792-gemme-493-dragoprinc.avif",
+    "date": "2026-04-29",
+    "taille": 184838,
+    "artiste": "Bottega dei Saracchi",
+    "oeuvre": 4,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 5,
+  "fields": {
+    "image": "image_oeuvre/5.avif",
+    "nom_image": "1717083356-fiasca3",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\1717083356-fiasca3.avif",
+    "date": "2026-04-29",
+    "taille": 499404,
+    "artiste": "Botteghe granducali",
+    "oeuvre": 5,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 6,
+  "fields": {
+    "image": "image_oeuvre/6.jpeg",
+    "nom_image": "Pokal",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\8978CEA3-484F-449D-8B26-5AC4D7DEFD47.jpeg",
+    "date": "2016-10-17",
+    "taille": 5964041,
+    "artiste": "Lind, Hanns Anthony",
+    "oeuvre": 6,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 7,
+  "fields": {
+    "image": "image_oeuvre/7.jpg",
+    "nom_image": "_pics_86071_KK_1623_44713",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_86071_KK_1623_44713.jpg",
+    "date": "2006-11-14",
+    "taille": 215279,
+    "artiste": "Saracchi - Werkstatt",
+    "oeuvre": 7,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 8,
+  "fields": {
+    "image": "image_oeuvre/8.jpg",
+    "nom_image": "_pics_86103_KK_1655_1",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_86103_KK_1655_1.jpg",
+    "date": "2010-07-26",
+    "taille": 215131,
+    "artiste": "Gian Stefano Caroni",
+    "oeuvre": 8,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 9,
+  "fields": {
+    "image": "image_oeuvre/9.jpg",
+    "nom_image": "_pics_87087_KK_888_29085",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87087_KK_888_29085.jpg",
+    "date": "2026-05-28",
+    "taille": 318779,
+    "artiste": "? mexicaine (?) et espagnole",
+    "oeuvre": 9,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 10,
+  "fields": {
+    "image": "image_oeuvre/10.jpg",
+    "nom_image": "_pics_87110_KK_911_01",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87110_KK_911_01.jpg",
+    "date": "2007-05-08",
+    "taille": 280995,
+    "artiste": "Leonhard I. Bräm",
+    "oeuvre": 10,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 11,
+  "fields": {
+    "image": "image_oeuvre/11.jpg",
+    "nom_image": "_pics_87112_KK_913_8436",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87112_KK_913_8436.jpg",
+    "date": "2006-07-19",
+    "taille": 335310,
+    "artiste": "? ibérique et sri lankaise",
+    "oeuvre": 11,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 12,
+  "fields": {
+    "image": "image_oeuvre/12.jpg",
+    "nom_image": "_pics_87258_KK_1059_01",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87258_KK_1059_01.jpg",
+    "date": "2008-11-10",
+    "taille": 329843,
+    "artiste": "Leonhard Umbach",
+    "oeuvre": 12,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 13,
+  "fields": {
+    "image": "image_oeuvre/13.jpg",
+    "nom_image": "_pics_87259_KK_1060_8483",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87259_KK_1060_8483.jpg",
+    "date": "2006-07-19",
+    "taille": 371480,
+    "artiste": "Wenzel Jamnitzer, Werkstatt",
+    "oeuvre": 13,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 14,
+  "fields": {
+    "image": "image_oeuvre/14.jpg",
+    "nom_image": "_pics_87263_KK_1064_01",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87263_KK_1064_01.jpg",
+    "date": "2008-11-10",
+    "taille": 372020,
+    "artiste": "Leonhard Umbach",
+    "oeuvre": 14,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 15,
+  "fields": {
+    "image": "image_oeuvre/15.jpg",
+    "nom_image": "_pics_87295_KK_1096_01_FS_web1 (1)",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87295_KK_1096_01_FS_web1 (1).jpg",
+    "date": "2012-07-19",
+    "taille": 706709,
+    "artiste": "Richard Toutain",
+    "oeuvre": 15,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 16,
+  "fields": {
+    "image": "image_oeuvre/18_mdRLieS.jpg",
+    "nom_image": "_pics_87303_KK_1104_8502_web1",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87303_KK_1104_8502_web1.jpg",
+    "date": "2025-06-05",
+    "taille": 2083035,
+    "artiste": "Christoph Jamnitzer",
+    "oeuvre": 16,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 17,
+  "fields": {
+    "image": "image_oeuvre/17.jpg",
+    "nom_image": "_pics_87323_KK_1124_01",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87323_KK_1124_01.jpg",
+    "date": "2008-08-29",
+    "taille": 358587,
+    "artiste": "Nikolaus Schmidt",
+    "oeuvre": 17,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 18,
+  "fields": {
+    "image": "image_oeuvre/16.jpg",
+    "nom_image": "_pics_87327_KK_1128_23173_web1",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87327_KK_1128_23173_web1.jpg",
+    "date": "2025-06-05",
+    "taille": 1157623,
+    "artiste": "Christoph Jamnitzer",
+    "oeuvre": 18,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 19,
+  "fields": {
+    "image": "image_oeuvre/19.jpg",
+    "nom_image": "_pics_87337_KK_1138",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87337_KK_1138.jpg",
+    "date": "2006-07-19",
+    "taille": 585495,
+    "artiste": "Nikolaus Schmidt",
+    "oeuvre": 19,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 21,
+  "fields": {
+    "image": "image_oeuvre/21.jpg",
+    "nom_image": "_pics_87689_KK_1490_44433",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87689_KK_1490_44433.jpg",
+    "date": "2026-05-28",
+    "taille": 426644,
+    "artiste": "Annibale Fontana",
+    "oeuvre": 21,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 22,
+  "fields": {
+    "image": "image_oeuvre/22.jpg",
+    "nom_image": "_pics_87694_KK_1495_44440",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87694_KK_1495_44440.jpg",
+    "date": "2006-11-14",
+    "taille": 254316,
+    "artiste": "Saracchi - Werkstatt",
+    "oeuvre": 22,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 23,
+  "fields": {
+    "image": "image_oeuvre/23.jpg",
+    "nom_image": "_pics_87708_KK_1509_36412",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87708_KK_1509_36412.jpg",
+    "date": "2006-06-13",
+    "taille": 1152180,
+    "artiste": "Girolamo Miseroni",
+    "oeuvre": 23,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 24,
+  "fields": {
+    "image": "image_oeuvre/24.jpg",
+    "nom_image": "_pics_87813_KK_1808_2",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87813_KK_1808_2.jpg",
+    "date": "2004-09-07",
+    "taille": 523839,
+    "artiste": "Null",
+    "oeuvre": 24,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 25,
+  "fields": {
+    "image": "image_oeuvre/25.jpg",
+    "nom_image": "_pics_87871_KK_1866_202107_04_web1",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_87871_KK_1866_202107_04_web1.jpg",
+    "date": "2021-07-07",
+    "taille": 547817,
+    "artiste": "Ottavio Miseroni",
+    "oeuvre": 25,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 26,
+  "fields": {
+    "image": "image_oeuvre/26.jpg",
+    "nom_image": "_pics_88230_KK_2224_44420",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_88230_KK_2224_44420.jpg",
+    "date": "2006-11-14",
+    "taille": 338498,
+    "artiste": "? Milan",
+    "oeuvre": 26,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 27,
+  "fields": {
+    "image": "image_oeuvre/27.jpg",
+    "nom_image": "_pics_88237_KK_2231_44478",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_88237_KK_2231_44478.jpg",
+    "date": "2006-06-14",
+    "taille": 299563,
+    "artiste": "Saracchi - Werkstatt",
+    "oeuvre": 27,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 28,
+  "fields": {
+    "image": "image_oeuvre/28.jpg",
+    "nom_image": "_pics_88242_KK_2236_44559",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_88242_KK_2236_44559.jpg",
+    "date": "2006-06-14",
+    "taille": 324810,
+    "artiste": "Null",
+    "oeuvre": 28,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 29,
+  "fields": {
+    "image": "image_oeuvre/29.jpg",
+    "nom_image": "_pics_88290_KK_2284_44425",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_88290_KK_2284_44425.jpg",
+    "date": "2006-06-14",
+    "taille": 341601,
+    "artiste": "? Milan",
+    "oeuvre": 29,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 30,
+  "fields": {
+    "image": "image_oeuvre/30.jpg",
+    "nom_image": "_pics_88297_KK_2291 (1)",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_88297_KK_2291 (1).jpg",
+    "date": "2006-06-14",
+    "taille": 350596,
+    "artiste": "Saracchi - Werkstatt",
+    "oeuvre": 30,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 31,
+  "fields": {
+    "image": "image_oeuvre/31.jpg",
+    "nom_image": "_pics_88305_KK_2299_01",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_88305_KK_2299_01.jpg",
+    "date": "2006-02-08",
+    "taille": 299278,
+    "artiste": "? Allemagne ou Espagne",
+    "oeuvre": 31,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 32,
+  "fields": {
+    "image": "image_oeuvre/32.jpg",
+    "nom_image": "_pics_88350_KK_2344_36438",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_88350_KK_2344_36438.jpg",
+    "date": "2006-06-14",
+    "taille": 301847,
+    "artiste": "Saracchi - Werkstatt",
+    "oeuvre": 32,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 33,
+  "fields": {
+    "image": "image_oeuvre/33.jpg",
+    "nom_image": "_pics_88360_KK_2354_44344 (1)",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_88360_KK_2354_44344 (1).jpg",
+    "date": "2006-06-14",
+    "taille": 359572,
+    "artiste": "Gasparo Miseroni",
+    "oeuvre": 33,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 34,
+  "fields": {
+    "image": "image_oeuvre/34.jpg",
+    "nom_image": "_pics_88371_KK_2365_08",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_88371_KK_2365_08.jpg",
+    "date": "2012-07-03",
+    "taille": 286384,
+    "artiste": "? Fribourg-en-Brisgau; Munich (?)",
+    "oeuvre": 34,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 35,
+  "fields": {
+    "image": "image_oeuvre/35.jpg",
+    "nom_image": "_pics_89275_KK_3269_1",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_89275_KK_3269_1.jpg",
+    "date": "2005-08-03",
+    "taille": 450500,
+    "artiste": "? Venise",
+    "oeuvre": 35,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 36,
+  "fields": {
+    "image": "image_oeuvre/36.jpg",
+    "nom_image": "_pics_89751_KK_3744_26115",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_89751_KK_3744_26115.jpg",
+    "date": "2006-07-19",
+    "taille": 300644,
+    "artiste": "? chinoise (dynastie Ming) ; ibérique",
+    "oeuvre": 36,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 37,
+  "fields": {
+    "image": "image_oeuvre/37.jpg",
+    "nom_image": "_pics_90103_KK_4096_01",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_90103_KK_4096_01.jpg",
+    "date": "2007-11-23",
+    "taille": 284606,
+    "artiste": "? français ou allemand",
+    "oeuvre": 37,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 38,
+  "fields": {
+    "image": "image_oeuvre/38.jpg",
+    "nom_image": "_pics_90405_KK_4398_01",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_90405_KK_4398_01.jpg",
+    "date": "2012-06-28",
+    "taille": 172815,
+    "artiste": "? Italie",
+    "oeuvre": 38,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 39,
+  "fields": {
+    "image": "image_oeuvre/39.jpg",
+    "nom_image": "_pics_92862_KK_6849_9303",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_92862_KK_6849_9303.jpg",
+    "date": "2006-07-19",
+    "taille": 287363,
+    "artiste": "? Augsbourg",
+    "oeuvre": 39,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 40,
+  "fields": {
+    "image": "image_oeuvre/40.jpg",
+    "nom_image": "_pics_92865_KK_6852_13969",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_92865_KK_6852_13969.jpg",
+    "date": "2007-01-10",
+    "taille": 233045,
+    "artiste": "Christoph Lencker",
+    "oeuvre": 40,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 41,
+  "fields": {
+    "image": "image_oeuvre/41.jpg",
+    "nom_image": "_pics_92866_KK_6853_201701_01",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_92866_KK_6853_201701_01.jpg",
+    "date": "2017-01-23",
+    "taille": 319595,
+    "artiste": "Johann Zechel",
+    "oeuvre": 41,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 42,
+  "fields": {
+    "image": "image_oeuvre/42.jpg",
+    "nom_image": "_pics_92876_KK_6863_2",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_92876_KK_6863_2.jpg",
+    "date": "2009-10-14",
+    "taille": 276104,
+    "artiste": "Endris II. Degen",
+    "oeuvre": 42,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 43,
+  "fields": {
+    "image": "image_oeuvre/43.jpg",
+    "nom_image": "_pics_92885_KK_6872_02_ret_web1",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_92885_KK_6872_02_ret_web1.jpg",
+    "date": "2006-10-19",
+    "taille": 1094455,
+    "artiste": "Anton Schweinberger",
+    "oeuvre": 43,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 44,
+  "fields": {
+    "image": "image_oeuvre/44.jpg",
+    "nom_image": "_pics_95060_KK_9043_1",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_95060_KK_9043_1.jpg",
+    "date": "2008-04-22",
+    "taille": 260020,
+    "artiste": "? Allemagne",
+    "oeuvre": 44,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 45,
+  "fields": {
+    "image": "image_oeuvre/45.jpg",
+    "nom_image": "_pics_96215_KK_10197",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_96215_KK_10197.jpg",
+    "date": "2007-02-07",
+    "taille": 318552,
+    "artiste": "? Nové Hrady",
+    "oeuvre": 45,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 46,
+  "fields": {
+    "image": "image_oeuvre/46.jpg",
+    "nom_image": "_pics_96246_KK_10228",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_96246_KK_10228.jpg",
+    "date": "2007-02-07",
+    "taille": 308033,
+    "artiste": "? Saxe ou Bohème",
+    "oeuvre": 46,
+    "licences": [
+      1
+    ]
+  }
+},
+{
+  "model": "artabase.image",
+  "pk": 47,
+  "fields": {
+    "image": "image_oeuvre/47.jpg",
+    "nom_image": "_pics_96247_KK_10229",
+    "url_source": "D:\\DOCTORAT\\PROJETS\\Base de données HN\\Objets\\_pics_96247_KK_10229.jpg",
+    "date": "2007-02-07",
+    "taille": 276034,
+    "artiste": "? Bohème",
+    "oeuvre": 47,
+    "licences": [
+      1
+    ]
+  }
+}
+]
