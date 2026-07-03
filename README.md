@@ -32,19 +32,27 @@ Projet réalisé pour appuyer les travaux de recherche d'une doctorante en histo
 
 ```bash
 # Cloner le dépôt
-git clone https://github.com/votre-pseudo/artabase.git
+https://github.com/dokanoukok-debug/Artabase.git
 cd artabase
 
 # Créer un environnement virtuel
 python -m venv venv
-source venv/bin/activate  # ou venv\Scripts\activate sous Windows
+source venv / bin / activate   # Linux / macOC
+env \ Scripts \ activate       # Windows
 
-# Installer les dépendances
-pip install -r requirements.txt
+# Installer les dépendances :
+pip install -r requirements . txt
 
-# Configurer la base PostgreSQL dans settings.py
 # puis appliquer les migrations
 python manage.py migrate
+
+#lancer le serveur :
+python manage . py runserver
+-> http :// localhost :8000
+
+
+# Configurer la base PostgreSQL dans settings.py
+
 
 # Lancer le serveur
 python manage.py runserver
