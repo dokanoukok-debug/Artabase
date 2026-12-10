@@ -3,42 +3,108 @@ ARTABASE - Instructions d'installation
 
 PRÉREQUIS
 ---------
-- Python 3.x
-- PostgreSQL
+- Python 3.12 ou plus récent (Django 6 ne fonctionne pas avec une version plus ancienne)
+  Vérifier avec :  python --version   (sous Windows, essayer aussi : py --version)
+- PostgreSQL (sous Windows : installateur officiel sur https://www.postgresql.org/download/windows/
+  ; noter le mot de passe choisi pour l'utilisateur « postgres » pendant l'installation)
+- Git
+
 
 1. CLONER LE DÉPÔT
 -------------------
     git clone https://github.com/dokanoukok-debug/Artabase.git
     cd Artabase/Projet_artabase
 
-2. INSTALLER LES DÉPENDANCES
------------------------------
-    python -m venv venv
-    source venv/bin/activate   (ou venv\Scripts\activate sous Windows)
+
+2. CRÉER L'ENVIRONNEMENT VIRTUEL ET INSTALLER LES DÉPENDANCES
+--------------------------------------------------------------
+Linux / macOS :
+    python3 -m venv venv
+    source venv/bin/activate
     pip install -r requirements.txt
 
-3. CONFIGURER LA BASE DE DONNÉES (PostgreSQL)
-----------------------------------------------
-Créer une base de données locale, avec un utilisateur et un mot de passe
-de votre choix.
+Windows (PowerShell) :
+    python -m venv venv
+    venv\Scripts\Activate.ps1
+    pip install -r requirements.txt
 
-Créer ensuite un fichier .env à la racine du projet (Projet_artabase/),
-non versionné, contenant :
+    Si PowerShell refuse d'exécuter le script d'activation (« l'exécution de
+    scripts est désactivée sur ce système »), lancer une seule fois :
+        Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+    puis relancer venv\Scripts\Activate.ps1
+
+Windows (invite de commandes cmd) :
+    venv\Scripts\activate.bat
+
+Quand l'environnement est actif, la ligne de commande commence par (venv).
+
+
+3. CRÉER LA BASE DE DONNÉES POSTGRESQL
+---------------------------------------
+Ouvrir psql avec l'utilisateur administrateur « postgres ».
+
+Linux :
+    sudo -u postgres psql
+
+Windows (le dossier dépend de la version installée, ici 17) :
+    & "C:\Program Files\PostgreSQL\17\bin\psql.exe" -U postgres
+    (ou ouvrir « SQL Shell (psql) » depuis le menu Démarrer)
+
+Puis, dans psql (remplacer le mot de passe) :
+    CREATE USER artabase WITH PASSWORD 'choisir_un_mot_de_passe';
+    CREATE DATABASE artabase_db OWNER artabase ENCODING 'UTF8';
+    \q
+
+
+4. CRÉER LE FICHIER .env
+-------------------------
+Dans le dossier Projet_artabase/ (celui qui contient manage.py), créer un
+fichier nommé exactement .env (sans extension), non versionné, contenant :
 
     DB_NAME=artabase_db
-    DB_USER=votre_utilisateur
-    DB_PASSWORD=votre_mot_de_passe
+    DB_USER=artabase
+    DB_PASSWORD=choisir_un_mot_de_passe
     DB_HOST=localhost
+
+Sous Windows : créer ce fichier avec VS Code (encodage UTF-8).
+Éviter « echo ... > .env » dans PowerShell (le fichier serait encodé en
+UTF-16 et illisible) et vérifier que le Bloc-notes n'a pas ajouté « .txt ».
 
 Le fichier settings.py lit automatiquement ces variables via
 python-decouple.
 
-4. APPLIQUER LES MIGRATIONS
-----------------------------
-    python manage.py migrate
 
-5. LANCER LE SERVEUR
+5. APPLIQUER LES MIGRATIONS ET CHARGER LES DONNÉES
+---------------------------------------------------
+    python manage.py migrate
+    python manage.py loaddata artabase_data.json
+    python manage.py createsuperuser
+
+(createsuperuser crée le compte qui permet de se connecter à l'administration.)
+
+
+6. LANCER LE SERVEUR
 ---------------------
     python manage.py runserver
 
-Le site sera accessible à l'adresse : http://127.0.0.1:8000
+Site :            http://127.0.0.1:8000
+Administration :  http://127.0.0.1:8000/admin
+
+
+ERREURS FRÉQUENTES
+-------------------
+- ModuleNotFoundError: No module named 'decouple'
+    -> l'environnement virtuel n'est pas activé, ou pip install -r requirements.txt
+       n'a pas été lancé.
+
+- decouple.UndefinedValueError: DB_NAME not found
+    -> le fichier .env est absent, mal placé (il doit être à côté de manage.py)
+       ou mal nommé (.env.txt).
+
+- UnicodeDecodeError: 'utf-8' codec can't decode byte ... (sous Windows, au migrate)
+    -> c'est en réalité une erreur de connexion à PostgreSQL dont le message en
+       français n'a pas pu être affiché : mot de passe incorrect, base inexistante
+       ou service PostgreSQL arrêté. Vérifier l'étape 3 et le fichier .env.
+
+- ERROR: No matching distribution found for Django==6.0.4
+    -> la version de Python est trop ancienne : installer Python 3.12 ou plus.
