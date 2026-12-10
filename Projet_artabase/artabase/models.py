@@ -17,7 +17,7 @@ class Pays(models.Model):
 
 
 class Artiste(models.Model):
-    nom = models.CharField(max_length=50)
+    nom = models.CharField(max_length=255)
     prenom = models.CharField(max_length=50, blank=True)
     pseudonyme = models.CharField(max_length=50, blank=True)
     role = models.CharField(max_length=50, blank=True)
@@ -87,7 +87,7 @@ class Tag(models.Model):
 
 
 class Decor(models.Model):
-    type_decor = models.CharField(max_length=50)
+    type_decor = models.CharField(max_length=255)
 
     def __str__(self):
         return self.type_decor
